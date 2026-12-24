@@ -104,6 +104,7 @@ nav:
     - 'DJI Goggles Integra': goggles/integra.md
     - 'DJI Goggles 3': goggles/g3.md
     - 'DJI Goggles N3': goggles/n3.md
+    - 'Модификации': goggles/mods.md
   - Видеопередатчики:
     - vtx/index.md
     - 'DJI Air Unit': vtx/air_unit.md
