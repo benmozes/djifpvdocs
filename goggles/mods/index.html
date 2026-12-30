@@ -2838,7 +2838,7 @@
 <tr>
 <td>Goggles 2</td>
 <td>зависит от мода</td>
-<td><a href="#haloos">HaloOS</a>, публичная бета</td>
+<td><a href="#haloos">HaloOS</a>, бета по коду доступа</td>
 <td><a href="#goggles-bridge">Goggles Bridge</a>, без взлома</td>
 </tr>
 <tr>
@@ -2972,8 +2972,8 @@
 <tbody>
 <tr>
 <td>Экран ПК в очках</td>
-<td>Shramko, Tinkerglass</td>
-<td>OpenN3Display, Shramko (бета), <a href="https://github.com/vsserafim/tinkerglass-mod-pcsim-n3">PC Sim N3</a></td>
+<td>Shramko, Tinkerglass, OpenG3</td>
+<td>OpenN3Display, Shramko (бета), N3 ROOT, <a href="https://github.com/vsserafim/tinkerglass-mod-pcsim-n3">PC Sim N3</a></td>
 <td>Goggles Bridge, <a href="#goggles-cast">Goggles Cast</a>, YMirror, HaloOS</td>
 <td>Goggles Bridge, Goggles Cast, YMirror, Shramko</td>
 </tr>
@@ -3000,10 +3000,10 @@
 </tr>
 <tr>
 <td>Видео из очков наружу</td>
-<td><a href="#ystreamer">YStreamer</a>, OpenG3, <a href="https://github.com/knpuma/goggle-3-liveview">FPV Studio</a>, <a href="https://github.com/IMFPV/IM-LINK">IM-LINK</a></td>
+<td><a href="#ystreamer">YStreamer</a>, Tinkerglass, OpenG3, <a href="https://github.com/knpuma/goggle-3-liveview">FPV Studio</a>, <a href="https://github.com/IMFPV/IM-LINK">IM-LINK</a>, <a href="https://github.com/IMFPV/IM-TAP">IM-TAP</a></td>
 <td>YStreamer, <a href="#n3-root">N3 ROOT</a></td>
 <td>YStreamer, HaloOS</td>
-<td>YStreamer</td>
+<td>YStreamer, IM-TAP</td>
 </tr>
 </tbody>
 </table>
@@ -3014,6 +3014,13 @@
 <li><strong>G3, v01.00.1600.</strong> Аналог с объединением четырёх антенн разработчики считают стабильным. Есть шрифты OSD, темы, фон, звуки, экран ПК, трансляция на ПК, OpenTrack.</li>
 <li><strong>N3, пока только v01.00.0900.</strong> Поддержка экспериментальная, версия для v01.00.1500 готовится. Для N3 заявлены <a href="https://github.com/tinkerglass-org/tinkerglass-mod-analog">аналог</a>, <a href="https://github.com/tinkerglass-org/tinkerglass-mod-background">фон</a>, <a href="https://github.com/tinkerglass-org/tinkerglass-mod-themes">темы</a>, <a href="https://github.com/tinkerglass-org/tinkerglass-mod-aircraft-list">список дронов</a> и <a href="https://github.com/tinkerglass-org/tinkerglass-mod-qol">мелкие улучшения</a>. Шрифты OSD, звуки и экран ПК выпущены только для G3. По данным Oscar Liang, аналог для N3 есть в сборке для разработки, а не на основном сайте.</li>
 </ul>
+<p>Интересные моды других авторов. Если мода нет в каталоге установщика, его можно добавить по ссылке в режиме разработчика:</p>
+<ul>
+<li><a href="https://github.com/Quintin-Online/tinkerglass-mod-whoopgates">Whoop Gates</a>: виртуальные гоночные ворота по распечатанным меткам, G3 и N3, бета.</li>
+<li><a href="https://github.com/FLORIANSV35/tinkerglass-mod-backpack">ELRS Backpack</a>: head tracking и смена канала через аппаратуру с ExpressLRS, G3, бета.</li>
+<li><a href="https://github.com/Quintin-Online/tinkerglass-mod-airdrop">AirDrop</a>: скачивание записей с SD-карты по Wi-Fi, G3, бета.</li>
+<li><a href="https://github.com/felizey/tinkerglass-mod-raw-stream">RAW stream</a>: видео с дрона на ПК без пережатия, G3. С H.265 бывают артефакты, лучше H.264.</li>
+</ul>
 <p><a href="https://tinkerglass.org/">Сайт и установщик</a> · <a href="https://github.com/tinkerglass-org/tinkerglass">GitHub</a> · <a href="https://github.com/tinkerglass-org/tinkerglass/blob/main/docs/safety.md">Что проверено на очках</a> · <a href="https://github.com/topics/tinkerglass-mod">Моды на GitHub</a></p>
 <h3 id="openn3display">OpenN3Display<a class="headerlink" href="#openn3display" title="Anchor link to this section for reference">⚓︎</a></h3>
 <p>Проект только для N3 и только для <strong>v01.00.0900</strong>. Принимает аналог на все четыре антенны, знает 40 каналов, ищет канал сам, пишет DVR на SD-карту. После установки ПК не нужен: аналог включается в меню очков. Ещё умеет показывать в очках экран Windows.</p>
@@ -3021,7 +3028,12 @@
 <p><a href="https://github.com/nitinbngowda/OpenN3Display">GitHub</a> · <a href="https://github.com/nitinbngowda/OpenN3Display/releases">Релизы</a> · <a href="https://github.com/nitinbngowda/OpenN3Display/blob/main/docs/SAFETY.md">Безопасность и восстановление</a></p>
 <h3 id="haloos">HaloOS<a class="headerlink" href="#haloos" title="Anchor link to this section for reference">⚓︎</a></h3>
 <p>Платформа для Goggles 2, встроенная в штатное меню: темы, цветные шрифты OSD, музыка, head tracking, трансляция по Wi-Fi и USB, HDMI-вход через карту захвата.</p>
-<p>Аналог на четыре антенны вышел в публичную бету. Для установщика нужен бесплатный код доступа. Порт для Integra проходит закрытый тест; функций с Wi-Fi и Bluetooth там не будет, потому что в очках нет этих модулей. Часть возможностей на сайте помечена «coming soon»: в публичной сборке их ещё нет.</p>
+<ul>
+<li><strong>Аналог на G2.</strong> Принимает на четыре антенны, но пока есть только в тестовой версии: в обычную публичную сборку, по словам разработчиков, он войдёт со следующим выпуском. По данным Oscar Liang, бета открыта всем, нужен бесплатный код доступа.</li>
+<li><strong>Integra.</strong> Идёт закрытый тест. Функций с Wi-Fi и Bluetooth не будет, потому что в очках нет этих модулей.</li>
+<li><strong>Установка перепрошивает очки.</strong> При первой настройке G2 установщик в несколько шагов ставит нужную версию прошивки. Не отключайте USB и питание, пока он не закончит.</li>
+</ul>
+<p>Возможности с пометкой «coming soon» на сайте есть только в тестовой версии. Через тот же установщик можно получить root на юнитах o4 и o4 Pro.</p>
 <p><a href="https://halo.racecopter.io/">Сайт</a> · <a href="https://halo.racecopter.io/analog.html">Аналог</a> · <a href="https://halo.racecopter.io/installer.html">Установщик</a></p>
 <h3 id="raven">Raven<a class="headerlink" href="#raven" title="Anchor link to this section for reference">⚓︎</a></h3>
 <p>Аналог для G3 на <strong>v01.00.1600</strong> с объединением четырёх антенн, поиском каналов и DVR. Ставится из браузера, есть временный режим. Своя среда запуска не уживается с другими мод-платформами; для Tinkerglass есть <a href="https://github.com/raven-analog/tinkerglass-mod-raven">отдельная альфа-сборка</a>, которую разработчики ещё не проверили на очках. N3 официально не поддерживается.</p>
@@ -3030,13 +3042,19 @@
 <p>Аналог, меню, DVR, темы и звуки для G3 на <strong>v01.00.1600</strong>. Чтобы запускаться при включении, меняет штатный файл <code>gps.default.so</code> в <code>/vendor</code>, поэтому риск выше, чем у временных модов. Установщик для Windows сначала сохраняет копию файла.</p>
 <p><a href="https://github.com/morrob955/OpenGoggles">GitHub</a></p>
 <h3 id="shramko-analog-fpv-link">Shramko Analog FPV Link<a class="headerlink" href="#shramko-analog-fpv-link" title="Anchor link to this section for reference">⚓︎</a></h3>
-<p>Альфа-версия аналога. На G3 с v01.00.1600 внутри работает приёмник Tinkerglass, для v01.00.1400 есть отдельный пакет. На N3 и G2 доступен только временный экспериментальный запуск.</p>
+<p>Альфа-версия аналога.</p>
+<ul>
+<li><strong>G3:</strong> для v01.00.1600 автор советует v0.6.0, внутри работает приёмник Tinkerglass. Для v01.00.1400 есть отдельный пакет.</li>
+<li><strong>N3:</strong> пакет v0.7.0 для v01.00.0900 работает до выключения очков и принимает на две антенны. У автора нет N3, сам он этот пакет не проверял.</li>
+<li><strong>G2:</strong> тоже только временный запуск, сначала нужен root через <a href="#openg2">OpenG2</a>.</li>
+</ul>
 <p><a href="https://github.com/AndriiShramko/shramko-analog-fpv-link">GitHub</a> · <a href="https://github.com/AndriiShramko/shramko-analog-fpv-link/releases">Релизы</a></p>
 <h3 id="opendji">OpenDJI<a class="headerlink" href="#opendji" title="Anchor link to this section for reference">⚓︎</a></h3>
 <p>Исследования радиомодулей, прошивок и интерфейса G2, G3 и N3, на которые опираются многие проекты из этого каталога. Полезен разработчикам. Если нужно просто летать на аналоге, выбирайте готовый мод.</p>
 <p><a href="https://github.com/LAP87/OpenDJI">GitHub</a></p>
 <h3 id="openg3">OpenG3<a class="headerlink" href="#openg3" title="Anchor link to this section for reference">⚓︎</a></h3>
-<p>Темы, шрифты и цвета OSD, трансляция экрана на ПК и в OBS для G3. Моды загружаются при каждом включении. Аналога нет: автор может вернуться к нему в январе 2027 года.</p>
+<p>Темы, шрифты и цвета OSD, экран ПК в очках, трансляция на ПК и в OBS. Только для G3 на <strong>v01.00.1600</strong>, нужен компьютер с Windows.</p>
+<p>Чтобы моды загружались при каждом включении, установщик меняет одну из библиотек DJI. Исходную он сохраняет и возвращает при удалении. Автор проверял мод только с Avata 2, работу с o4 Pro и другими юнитами не проверял. Аналога нет, автор может вернуться к нему в январе 2027 года.</p>
 <p><a href="https://github.com/LeZed97/OpenG3">GitHub</a></p>
 <h2 id="hdzero-и-другие-цифровые-системы">HDZero и другие цифровые системы<a class="headerlink" href="#hdzero-и-другие-цифровые-системы" title="Anchor link to this section for reference">⚓︎</a></h2>
 <h3 id="openofdm">OpenOFDM<a class="headerlink" href="#openofdm" title="Anchor link to this section for reference">⚓︎</a></h3>
@@ -3083,20 +3101,21 @@
 <p>Передаёт экран Windows в Goggles 2 и Integra по USB через DJI Virtual Flight, 60 или 100 Гц. Прошивку не меняет. Ставится обычным установщиком, Python не нужен, но нужен USB-драйвер из DJI Assistant 2 и кабель USB-A — USB-C. По Wi-Fi работает только на очках с HaloOS.</p>
 <p><a href="https://github.com/baldden/goggles-cast">GitHub</a> · <a href="https://github.com/baldden/goggles-cast/releases">Релизы</a></p>
 <h3 id="ymirror">YMirror<a class="headerlink" href="#ymirror" title="Anchor link to this section for reference">⚓︎</a></h3>
-<p>Показывает экран Android-телефона или компьютера в Goggles 2 и Integra по USB. Прошивку не меняет.</p>
+<p>Показывает экран Android-телефона или компьютера в Goggles 2 и Integra по USB. Прошивку не меняет. Готовых сборок пока нет, приложение нужно собирать из исходников. Если это не подходит, возьмите <a href="#goggles-bridge">Goggles Bridge</a> или <a href="#goggles-cast">Goggles Cast</a>.</p>
 <p><a href="https://github.com/YLabs-FPV/YMirror">GitHub</a></p>
 <h3 id="goggles-2-android-bridge">Goggles 2 Android Bridge<a class="headerlink" href="#goggles-2-android-bridge" title="Anchor link to this section for reference">⚓︎</a></h3>
-<p>Приложение для Android выводит в Goggles 2 экран или камеру телефона и картинку с USB-приёмника аналога. Взлом очков не нужен.</p>
-<p><a href="https://github.com/devilcg/goggles2-android-bridge">GitHub</a></p>
+<p>Приложение для Android выводит в Goggles 2 экран или камеру телефона, картинку с USB-приёмника аналога или с карты захвата HDMI. Работает через DJI Virtual Flight, взлом очков не нужен.</p>
+<p><a href="https://github.com/devilcg/goggles2-android-bridge">GitHub</a> · <a href="https://github.com/devilcg/goggles2-android-bridge/releases">Релизы</a></p>
 <h3 id="ystreamer">YStreamer<a class="headerlink" href="#ystreamer" title="Anchor link to this section for reference">⚓︎</a></h3>
-<p>Не мод, а программа для Raspberry Pi 4B. Забирает видео из G2, Integra, G3 или N3 по USB и отдаёт на HDMI, в браузер, RTSP, SRT, RTMP и UDP, умеет записывать.</p>
+<p>Не мод, а программа для Raspberry Pi 4B. Забирает видео из G2, Integra, G3 или N3 по USB и отдаёт на HDMI, в браузер, RTSP, SRT, RTMP и UDP, умеет записывать. Очки V1 и V2 поддерживает экспериментально.</p>
 <p><a href="https://ystreamer.yarosfpv.com/">Сайт и документация</a> · <a href="https://github.com/YLabs-FPV/YStreamer">GitHub</a></p>
 <h2 id="инструменты-для-разработчиков">Инструменты для разработчиков<a class="headerlink" href="#инструменты-для-разработчиков" title="Anchor link to this section for reference">⚓︎</a></h2>
 <h3 id="toolya">Toolya<a class="headerlink" href="#toolya" title="Anchor link to this section for reference">⚓︎</a></h3>
 <p>Root и ADB для G3 из браузера, захват экрана, управление интерфейсом. Проверен на v01.00.0900, v01.00.1500 и v01.00.1600.</p>
 <p><a href="https://toolya.dev/">Веб-интерфейс</a> · <a href="https://github.com/grom-labs/toolya">GitHub</a></p>
 <h3 id="n3-root">N3 ROOT<a class="headerlink" href="#n3-root" title="Anchor link to this section for reference">⚓︎</a></h3>
-<p>Программа для Windows: временный root на N3, темы, вывод видео из очков на ПК. Проверена на v01.00.0900, поддержка v01.00.1300 экспериментальная.</p>
+<p>Программа для Windows: root на N3 до перезагрузки, темы, экран ПК в очках и вывод видео из очков на ПК. Проверена на v01.00.0900, поддержка v01.00.1300 экспериментальная.</p>
+<p>Автор предупреждает: запись в системный раздел <code>/system</code> превращает очки в кирпич, и способа восстановить их нет. Сама программа туда не пишет.</p>
 <p><a href="https://github.com/E420Z/DJI-GOGGLE-N3-ADB-ROOT-SHELL-APP">GitHub</a></p>
 <h3 id="openg2">OpenG2<a class="headerlink" href="#openg2" title="Anchor link to this section for reference">⚓︎</a></h3>
 <p>Root для Goggles 2. Получают его на v01.05.0000, после чего очки можно обновить до v01.14.0000 с сохранением доступа. Весь путь автор прошёл один раз на одних очках. Аналога нет.</p>
@@ -3171,7 +3190,7 @@
     <span class="md-icon" title="Последнее обновление">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="30 декабря 2026 г. 04:24:50 UTC">2026-12-30</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="30 декабря 2026 г. 04:47:01 UTC">2026-12-30</span>
   </span>
 
     
