@@ -1,6 +1,7 @@
 ---
 icon: octicons/cpu-24
 title: Список передатчиков DJI FPV System
+description: 'Все юниты DJI для FPV: Air Unit, Caddx Vista, o3, o4 и o4 Pro. Прошивки, характеристики, схемы подключения'
 ---
 # Список передатчиков DJI FPV System
 

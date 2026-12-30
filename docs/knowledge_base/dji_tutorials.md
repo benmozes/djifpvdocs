@@ -1,7 +1,7 @@
 ---
 icon: material/message-video
 title: Инструкции
-description: Официальные видеоинструкции DJI
+description: 'Видеоинструкции DJI для o4 и o4 Pro: активация, прошивка, сопряжение, настройка Betaflight, замена камеры и антенн'
 glightbox: true
 ---
 # DJI O4 Air Unit Series

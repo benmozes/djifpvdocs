@@ -1,7 +1,7 @@
 ---
 icon: simple/dji
 title:  DJI Assistant 2 
-description: приложение для активации и прошивки
+description: 'Какой DJI Assistant 2 нужен для ваших очков и юнита и где его скачать. Активация и прошивка'
 ---
 ## DJI Assistant 2 (Consumer Drone Series)
 

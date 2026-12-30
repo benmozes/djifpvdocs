@@ -1,7 +1,7 @@
 ---
 icon: material/water-off-outline
 title: Влагозащита юнитов
-description: Пошаговые инструкции для Caddx Vista, o3 Air Unit, o4 Air Unit
+description: 'Как защитить от влаги Caddx Vista, o3, o4 и o4 Pro: пошаговые инструкции с фото'
 ---
 # Влагозащита юнитов
 

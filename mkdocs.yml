@@ -203,7 +203,7 @@ plugins:
       tags_slugify_format: "tag:{slug}"
   - social:
       cards_layout_options:
-        background_color: "#48c9b0"
+        background_color: "#1d2129"
       enabled: !ENV [CI, false]
   - blog:
       blog_dir: blog

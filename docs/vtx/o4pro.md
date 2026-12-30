@@ -5,7 +5,7 @@ tags:
   - third_gen
   - vtx
 title: DJI o4 Pro Air Unit
-description: Актуальная прошивка, спеки, совместимость
+description: 'Актуальная прошивка o4 Pro, характеристики, совместимость с очками, схема подключения и CAD-файлы'
 ---
 # DJI o4 Pro Air Unit
 <figure markdown="span">

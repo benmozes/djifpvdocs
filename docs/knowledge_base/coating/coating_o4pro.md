@@ -1,6 +1,6 @@
 ---
 title: влагозащита o4 Air Unit Pro
-# description: Защищаем от влаги o4 Air unit Pro
+description: 'Как защитить от влаги камеру и плату o4 Pro: точки нанесения и результат на фото'
 glightbox: true
 ---
 # влагозащита o4 Air Unit Pro

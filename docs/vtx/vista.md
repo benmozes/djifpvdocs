@@ -6,7 +6,7 @@ tags:
   - vtx
 title: Caddx Vista
 subtitle: Air Unit (lite), Runcam Link
-description: Актуальная прошивка, спеки, совместимость
+description: 'Актуальная прошивка Caddx Vista и Runcam Link, характеристики, совместимость с очками и схема подключения'
 ---
 # Caddx Vista
 

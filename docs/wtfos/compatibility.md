@@ -1,4 +1,9 @@
-# Совместимость
+---
+title: Совместимость WTFOS
+description: 'Какие прошивки подходят для установки WTFOS на очки V1 и V2, Air Unit и Caddx Vista'
+---
+
+# Совместимость WTFOS { #совместимость }
 !!! tip "Важно!"
     с выходом <a href="https://github.com/fpv-wtf/butter" target="_blank">butter</a> можно откатиться с любой прошивки
 

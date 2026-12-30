@@ -1,7 +1,7 @@
 ---
 icon: material/bug-outline
 title: Известные баги
-description: Баги и особенности, о которых мы знаем
+description: 'Известные баги очков и юнитов DJI: какие уже исправлены, а какие ещё нет'
 glightbox: true
 ---
 

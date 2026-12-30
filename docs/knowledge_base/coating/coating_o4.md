@@ -1,6 +1,6 @@
 ---
 title: влагозащита o4 Air Unit
-# description: Защищаем от влаги o4 Air Unit
+description: 'Как защитить от влаги камеру и плату o4 Air Unit: куда наносить клей, а куда нельзя'
 ---
 
 # влагозащита o4 Air Unit (lite)

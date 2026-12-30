@@ -1,7 +1,7 @@
 ---
 icon: material/file-download-outline
 title:  DJI Fly
-description: Мобильное приложение для стриминга на телефон
+description: 'Версии DJI Fly для Android на нашем зеркале, требования и список подходящих телефонов'
 ---
 
 

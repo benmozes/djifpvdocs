@@ -4,6 +4,7 @@ tags:
     - first_gen
     - wtfos
 title: WTFOS
+description: 'Доработка прошивки от энтузиастов для DJI FPV Goggles V1 и V2, Air Unit и Caddx Vista: инструкции и ссылки'
 ---
 # WTFOS
 

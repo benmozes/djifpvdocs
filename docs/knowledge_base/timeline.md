@@ -1,7 +1,7 @@
 ---
 icon: material/timeline-text-outline
 title: Краткая история DJI в FPV
-description: Ключевые вехи в железе и прошивках
+description: 'Как развивалась цифровая FPV-система DJI: ключевые очки, юниты и прошивки по годам'
 ---
 
 # Краткая история DJI в FPV

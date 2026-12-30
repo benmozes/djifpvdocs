@@ -1,6 +1,7 @@
 ---
 icon: fontawesome/solid/vr-cardboard
 title: Список очков DJI FPV System
+description: 'Все очки цифровой FPV-системы DJI, от FPV Goggles до Goggles N3: прошивки, характеристики, совместимость'
 ---
 # Список очков DJI FPV System
 <div class="grid cards" markdown>

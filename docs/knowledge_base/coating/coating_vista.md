@@ -1,6 +1,6 @@
 ---
 title:  влагозащита Caddx Vista
-# description: Защищаем от влаги Caddx Vista
+description: 'Как защитить Caddx Vista от влаги: разборка и нанесение клея B7000 по шагам, с фото'
 ---
 # влагозащита Caddx Vista
 

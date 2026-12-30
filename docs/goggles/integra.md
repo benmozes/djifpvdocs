@@ -4,7 +4,7 @@ tags:
   - e3t
   - second_gen
 title: DJI Goggles Integra
-description: Актуальная прошивка, спеки, совместимость
+description: 'Актуальная прошивка Goggles Integra, совместимость с юнитами, характеристики, расположение антенн и трансляция на другие очки'
 ---
 # DJI Goggles Integra
 <figure markdown="span">

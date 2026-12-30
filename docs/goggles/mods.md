@@ -1,5 +1,7 @@
 ---
+title: Модификации очков DJI
 icon: material/puzzle-outline
+description: 'Какие моды ставить на Goggles 2, Integra, 3 и N3: аналог без внешнего приёмника, HDZero, экран ПК, OSD и нужные прошивки'
 ---
 
 # Модификации DJI Goggles 2, Integra, 3 и N3

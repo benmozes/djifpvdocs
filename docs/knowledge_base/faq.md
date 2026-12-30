@@ -1,7 +1,7 @@
 ---
 icon: material/frequently-asked-questions
 title: FAQ
-description: часто задаваемые вопросы
+description: 'Дальность, антенны и разъёмы, FCC, OSD, запись DVR, Gyroflow и файлы .LRF: короткие ответы на частые вопросы'
 glightbox: true
 ---
 

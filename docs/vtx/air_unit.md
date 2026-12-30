@@ -5,7 +5,7 @@ tags:
   - wtfos
   - vtx
 title: DJI FPV Air Unit
-description: Актуальная прошивка, спеки, совместимость
+description: 'Актуальная прошивка первого Air Unit, характеристики, совместимость с очками и схема подключения'
 glightbox: true
 ---
 # DJI FPV Air Unit
