@@ -1623,10 +1623,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#openipc-и-walksnail-avatar" class="md-nav__link">
+  <a href="#open-avatar" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        OpenIPC и Walksnail Avatar
+        Open Avatar
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#openipc" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        OpenIPC
       </span>
     </span>
   </a>
@@ -2557,10 +2568,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#openipc-и-walksnail-avatar" class="md-nav__link">
+  <a href="#open-avatar" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        OpenIPC и Walksnail Avatar
+        Open Avatar
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#openipc" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        OpenIPC
       </span>
     </span>
   </a>
@@ -2923,6 +2945,12 @@
 <td>Тест</td>
 </tr>
 <tr>
+<td><a href="#open-avatar">Open Avatar</a></td>
+<td>Walksnail Avatar</td>
+<td>Тест</td>
+<td>—</td>
+</tr>
+<tr>
 <td><a href="#fpvos-tinkerglass">fpvOS для Tinkerglass</a></td>
 <td>Ascent, BETAFPV P1 и другие на чипе AR8030, прошитые в fpvOS</td>
 <td>Тест</td>
@@ -3022,8 +3050,22 @@
 <p>До включения очков поставьте антенны на все разъёмы. На N3 мощность передатчика не регулируется, и защиты от перегрева нет.</p>
 </div>
 <p><a href="https://github.com/bkleiner/tinkerglass-mod-fpvos">GitHub</a></p>
-<h3 id="openipc-и-walksnail-avatar">OpenIPC и Walksnail Avatar<a class="headerlink" href="#openipc-и-walksnail-avatar" title="Anchor link to this section for reference">⚓︎</a></h3>
-<p>Моды для G3 только разрабатываются и живого видео пока не показывают: <a href="https://github.com/wdunn001/g3-openipc">g3-openipc</a>, <a href="https://github.com/wdunn001/g3-walksnail">g3-walksnail</a>.</p>
+<h3 id="open-avatar">Open Avatar<a class="headerlink" href="#open-avatar" title="Anchor link to this section for reference">⚓︎</a></h3>
+<p>Мод для Tinkerglass: принимает видео Walksnail Avatar на радиомодуль G3, без внешнего приёмника. Работает только на G3 с v01.00.1600. Это альфа-версия, первая сборка вышла 29.12.2026.</p>
+<p><strong>Живое видео есть, но пока только на столе.</strong> Автор проверял мод на одних очках с двумя передатчиками Moonlight, на расстоянии в несколько метров. В полёте мод не испытывали, другие передатчики Avatar тоже.</p>
+<p>По замерам автора:</p>
+<ul>
+<li>картинка 1080p60 или 720p100, задержка от камеры до экрана около 34 мс;</li>
+<li>работают привязка, смена канала, настройки камеры и OSD из Betaflight;</li>
+<li>при сильных помехах картинка может рассыпаться, а после потери связи возвращается примерно за 4 секунды.</li>
+</ul>
+<div class="admonition warning">
+<p class="admonition-title">очки не только принимают, но и передают</p>
+<p>До включения очков поставьте антенны на все разъёмы. Не ставьте мод вместе с fpvOS: оба занимают радиомодуль.</p>
+</div>
+<p><a href="https://github.com/Rockthecasbahh/open-avatar">GitHub</a> · <a href="https://github.com/Rockthecasbahh/open-avatar/releases">Релизы</a></p>
+<h3 id="openipc">OpenIPC<a class="headerlink" href="#openipc" title="Anchor link to this section for reference">⚓︎</a></h3>
+<p>Мод для G3 <a href="https://github.com/wdunn001/g3-openipc">g3-openipc</a> только разрабатывается: на очках его ещё не запускали, видео он не показывает.</p>
 <h2 id="экран-пк-и-вывод-видео">Экран ПК и вывод видео<a class="headerlink" href="#экран-пк-и-вывод-видео" title="Anchor link to this section for reference">⚓︎</a></h2>
 <h3 id="shramko-goggles-link">Shramko Goggles Link<a class="headerlink" href="#shramko-goggles-link" title="Anchor link to this section for reference">⚓︎</a></h3>
 <p>Показывает экран компьютера в очках по USB: симуляторы, видео, на G3 ещё и head tracking.</p>
@@ -3129,7 +3171,7 @@
     <span class="md-icon" title="Последнее обновление">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="30 декабря 2026 г. 04:18:31 UTC">2026-12-30</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-iso_date" title="30 декабря 2026 г. 04:24:50 UTC">2026-12-30</span>
   </span>
 
     
