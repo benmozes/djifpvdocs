@@ -2,130 +2,237 @@
 icon: material/puzzle-outline
 ---
 
-# Модификации DJI Goggles 2, 3 и N3
+# Модификации DJI Goggles 2, Integra, 3 и N3
 
-Каталог сторонних проектов: аналоговый FPV, шрифты OSD, root, интерфейс, симуляторы и вывод видео. Последняя проверка ссылок и документации: **24.12.2026**.
+Сторонние проекты для очков DJI: аналог и HDZero на штатном радиомодуле, экран ПК, шрифты OSD, темы, вывод видео. Сведения взяты из документации разработчиков и обзоров, сами мы моды не испытывали. Последняя проверка: **30.12.2026**.
 
-!!! warning "Экспериментальное ПО"
-    Это не официальные модификации DJI. Возможны потеря гарантии, сбой загрузки очков и потеря изображения в полёте. Проверяйте точную модель, версию прошивки и инструкцию восстановления. Не устанавливайте несколько мод-платформ одновременно. Тестируйте сначала на стенде, по возможности в RAM-режиме. Не обновляйте и не понижайте прошивку ради модов без подтверждённой процедуры для вашей модели.
+!!! warning "Это экспериментальное ПО"
+    DJI эти моды не поддерживает и может отказать в гарантии. Неудачная установка может вывести очки из строя, а картинка может пропасть в полёте.
 
-## Совместимость
+    - Не обновляйте прошивку, пока не проверите, что мод её поддерживает.
+    - Не ставьте две мод-платформы сразу: сначала удалите одну, потом ставьте другую.
+    - Если есть временный режим (RAM), начните с него: после перезагрузки мод исчезнет.
+    - До установки прочитайте, как вернуть очки в исходное состояние.
+    - Первую проверку делайте на столе, со снятыми пропеллерами.
 
-**Да** — разработчик документирует доступную поддержку конкретной модели для указанных функций; это не означает стабильность. **Тест** — ограниченные испытания, прототип или неподтверждённый релиз, не рекомендация для полётов. **—** — доступная поддержка не подтверждена.
+## Что ставить на ваши очки
 
-| Проект | G2 | G3 | N3 | Основные функции |
+| Очки | Прошивка для модов | Аналог без внешнего приёмника | Экран ПК и симуляторы |
+| --- | --- | --- | --- |
+| Goggles 3 | v01.00.1600 | [Tinkerglass](#tinkerglass), [Raven](#raven) | [Shramko Goggles Link](#shramko-goggles-link), Tinkerglass |
+| Goggles N3 | v01.00.0900 | [OpenN3Display](#openn3display), [Tinkerglass](#tinkerglass) | [OpenN3Display](#openn3display) |
+| Goggles 2 | зависит от мода | [HaloOS](#haloos), публичная бета | [Goggles Bridge](#goggles-bridge), без взлома |
+| Goggles Integra | зависит от мода | [HaloOS](#haloos), закрытый тест | [Goggles Bridge](#goggles-bridge), без взлома |
+
+Прошивки от 24.12.2026 выпущенные аналоговые моды пока не поддерживают:
+
+- **v01.00.1700 для Goggles 3.** Разработчики Tinkerglass просят на неё не обновляться, пока не проверят. Закрыла ли DJI доступ для модов, неизвестно.
+- **v01.00.1500 для N3.** Доступ есть, поддержка в Tinkerglass [готовится](#dji-goggles-n3-что-действительно-известно).
+
+## Кто что умеет
+
+**Да**: разработчик выпустил эту функцию для этих очков. **Тест**: бета, альфа или единичные испытания. **—**: поддержка не заявлена. «Да» не означает, что мод надёжен в полёте.
+
+### Аналог 5,8 ГГц на штатном радиомодуле
+
+| Проект | G3 | N3 | G2 | Integra | Условия |
+| --- | --- | --- | --- | --- | --- |
+| [Tinkerglass](#tinkerglass) | Да | Тест | — | — | Бесплатно, открытый код |
+| [Raven](#raven) | Тест | — | — | — | Бесплатно, код опубликован |
+| [OpenN3Display](#openn3display) | — | Тест | — | — | Бесплатно, открытый код |
+| [HaloOS](#haloos) | — | — | Тест | Тест | Бесплатно, нужен код доступа |
+| [OpenGoggles](#opengoggles) | Тест | — | — | — | Бесплатно, открытый код |
+| [Shramko Analog FPV Link](#shramko-analog-fpv-link) | Тест | Тест | Тест | — | Бесплатно, открытый код |
+| [OpenDJI](#opendji) | Тест | Тест | Тест | — | Исследования, для разработчиков |
+
+### Другие цифровые системы
+
+| Проект | Что принимает | G3 | N3 |
+| --- | --- | --- | --- |
+| [OpenOFDM](#openofdm) | HDZero | Тест | Тест |
+| [fpvOS для Tinkerglass](#fpvos-tinkerglass) | Ascent, BETAFPV P1 и другие на чипе AR8030, прошитые в fpvOS | Тест | Тест, только своя сборка |
+
+### Экран ПК, OSD, темы и вывод видео
+
+| Функция | G3 | N3 | G2 | Integra |
 | --- | --- | --- | --- | --- |
-| [OpenDJI](https://github.com/LAP87/OpenDJI) | Тест | Тест | Тест | Исследования, root, SDR, аналог |
-| [Tinkerglass](https://github.com/tinkerglass-org/tinkerglass) | — | Да | Тест | Платформа модов, аналог, OSD (G3) |
-| [Shramko Goggles Link](https://github.com/AndriiShramko/shramko-goggles-link) | Тест | Да | Тест | Симуляторы, USB-дисплей, head tracking (G3) |
-| [OpenN3Display](https://github.com/nitinbngowda/OpenN3Display) | — | — | Тест | Аналог, DVR, экран ПК |
-| [Goggles Bridge](https://github.com/Ammaar-Alam/goggles-bridge) | Да | — | — | Экран ПК через USB |
-| [YStreamer](https://github.com/YLabs-FPV/YStreamer) | Да | Да | Да | Внешний видеовыход через Raspberry Pi |
-| [OpenGoggles](https://github.com/morrob955/OpenGoggles) | — | Да | — | Постоянный root, аналог, меню |
-| [Toolya](https://github.com/grom-labs/toolya) | — | Да | — | Root/ADB, инструменты разработчика |
-| [Raven](https://github.com/raven-analog/raven) | — | Да | — | Аналоговый приём, QuadFusion |
-| [HaloOS](https://halo.racecopter.io/) | Тест | — | — | Темы, видео, OSD, head tracking |
+| Экран ПК в очках | Shramko, Tinkerglass | OpenN3Display, Shramko (бета), [PC Sim N3](https://github.com/vsserafim/tinkerglass-mod-pcsim-n3) | Goggles Bridge, [Goggles Cast](#goggles-cast), YMirror, HaloOS | Goggles Bridge, Goggles Cast, YMirror, Shramko |
+| Head tracking для ПК | Shramko, Tinkerglass | — | HaloOS | HaloOS (тест) |
+| Шрифты OSD | Tinkerglass, [OpenG3](#openg3) | [N3 Font](https://github.com/Claus-GS/n3-FontPicker) (тест) | HaloOS | — |
+| Темы и фон | Tinkerglass, OpenG3 | Tinkerglass | HaloOS | HaloOS (тест) |
+| Видео из очков наружу | [YStreamer](#ystreamer), OpenG3, [FPV Studio](https://github.com/knpuma/goggle-3-liveview), [IM-LINK](https://github.com/IMFPV/IM-LINK) | YStreamer, [N3 ROOT](#n3-root) | YStreamer, HaloOS | YStreamer |
 
-## Проекты
-
-### OpenDJI
-
-Исследовательский проект: Pigeon (G2), Sparrow2 (G3/N3), SDR, root/ADB, модификация UI. Цветной аналог на G2 и G3 показан на стенде. Для N3 документированы root и SDR на 01.00.0900; не следует считать это готовым аналоговым приёмником для полёта.
-
-- [GitHub](https://github.com/LAP87/OpenDJI)
-- [Mod framework](https://github.com/LAP87/OpenDJI/tree/main/mods)
+## Мод-платформы и аналог
 
 ### Tinkerglass
 
-Открытая платформа плагинов с браузерным установщиком. На G3 (01.00.1600) документированы аналог, шрифты OSD, фон, звуки и другие расширения. Для N3 (01.00.0900) подтверждены ограниченные тесты root, загрузчика, аналогового мода, фона и выключения экрана. Совместимость остальных плагинов и стабильность полётов на N3 не подтверждены.
+Открытая платформа модов. Ставится из Chrome или Edge по USB, системный раздел не меняет, работает во временном или постоянном режиме.
 
-- [Сайт и установщик](https://tinkerglass.org/)
-- [GitHub](https://github.com/tinkerglass-org/tinkerglass)
-- [Матрица аппаратных тестов](https://github.com/tinkerglass-org/tinkerglass/blob/main/docs/safety.md)
-- [OSD Fonts](https://github.com/tinkerglass-org/tinkerglass-mod-osd-fonts) — проверка шрифтов на G3; не заявляем поддержку N3.
+- **G3, v01.00.1600.** Аналог с объединением четырёх антенн разработчики считают стабильным. Есть шрифты OSD, темы, фон, звуки, экран ПК, трансляция на ПК, OpenTrack.
+- **N3, пока только v01.00.0900.** Поддержка экспериментальная, версия для v01.00.1500 готовится. Для N3 заявлены [аналог](https://github.com/tinkerglass-org/tinkerglass-mod-analog), [фон](https://github.com/tinkerglass-org/tinkerglass-mod-background), [темы](https://github.com/tinkerglass-org/tinkerglass-mod-themes), [список дронов](https://github.com/tinkerglass-org/tinkerglass-mod-aircraft-list) и [мелкие улучшения](https://github.com/tinkerglass-org/tinkerglass-mod-qol). Шрифты OSD, звуки и экран ПК выпущены только для G3. По данным Oscar Liang, аналог для N3 есть в сборке для разработки, а не на основном сайте.
 
-### Shramko Goggles Link
-
-Передача рабочего стола в очки по USB для симуляторов и видео; head tracking подтверждён на G3. G2 и N3 экспериментальны, разработчики не проверили релизы на собственных экземплярах этих моделей. Отдельный аналоговый проект имеет альфа-поддержку G3; аналог на N3 и G2 не подтверждён.
-
-- [GitHub](https://github.com/AndriiShramko/shramko-goggles-link)
-- [Analog FPV Link](https://github.com/AndriiShramko/shramko-analog-fpv-link)
+[Сайт и установщик](https://tinkerglass.org/) · [GitHub](https://github.com/tinkerglass-org/tinkerglass) · [Что проверено на очках](https://github.com/tinkerglass-org/tinkerglass/blob/main/docs/safety.md) · [Моды на GitHub](https://github.com/topics/tinkerglass-mod)
 
 ### OpenN3Display
 
-Специализированный проект для N3 **только на 01.00.0900**. Windows-приложение, экран ПК через USB, экспериментальный цветной аналоговый приём на штатном радиочипе, меню, поиск каналов, объединение антенн, DVR на SD. Не считаем подтверждёнными надёжность на дистанции полёта, PAL во всех режимах или совместимость с новыми прошивками. Это не основание покупать N3 ради аналога.
+Проект только для N3 и только для **v01.00.0900**. Принимает аналог на все четыре антенны, знает 40 каналов, ищет канал сам, пишет DVR на SD-карту. После установки ПК не нужен: аналог включается в меню очков. Ещё умеет показывать в очках экран Windows.
 
-- [GitHub и документация](https://github.com/nitinbngowda/OpenN3Display)
-- [Релизы](https://github.com/nitinbngowda/OpenN3Display/releases)
+По замеру автора, задержка от камеры до экрана в среднем 29,6 мс: одна камера и одни очки. Для установки нужен компьютер с Windows 10 или 11.
 
-### Goggles Bridge
-
-Передача изображения Windows/macOS на Goggles 2 и Integra через USB с использованием Virtual Flight без изменения штатной прошивки.
-
-- [GitHub](https://github.com/Ammaar-Alam/goggles-bridge)
-
-### YStreamer
-
-Программа для Raspberry Pi 4B: получает видеопоток очков по USB, выводит его через HDMI, браузер, RTSP/SRT/RTMP/UDP, позволяет записывать видео. В документации перечислены G2, G3 и N3. Это внешний видеовыход, не мод прошивки и не нативный аналоговый приёмник.
-
-- [GitHub](https://github.com/YLabs-FPV/YStreamer)
-- [Сайт и документация](https://ystreamer.yarosfpv.com/)
-
-### OpenGoggles
-
-Модификация G3 на 01.00.1600: постоянный root, аналоговый режим, меню, DVR, темы и звуки. Модифицирует штатный файл в /vendor; риск выше, чем у временных модов. Поддержка N3 не подтверждена.
-
-- [GitHub](https://github.com/morrob955/OpenGoggles)
-
-### Toolya
-
-Инструментарий для разработчиков G3: root через WebUSB, ADB, захват экрана, управление интерфейсом, установка модов. Не является аналоговым приёмником. Поддержка N3 не заявлена.
-
-- [GitHub](https://github.com/grom-labs/toolya)
-- [Веб-интерфейс](https://toolya.dev/)
-
-### Raven
-
-Аналоговый приём G3 (01.00.1600) с когерентным объединением четырёх антенн. Сканирование каналов, меню, временная установка в RAM. Для N3 есть демонстрация радиотракта, но проверенная установка и поддержка отсутствуют.
-
-- [GitHub](https://github.com/raven-analog/raven)
-- [Релизы](https://github.com/raven-analog/raven/releases)
+[GitHub](https://github.com/nitinbngowda/OpenN3Display) · [Релизы](https://github.com/nitinbngowda/OpenN3Display/releases) · [Безопасность и восстановление](https://github.com/nitinbngowda/OpenN3Display/blob/main/docs/SAFETY.md)
 
 ### HaloOS
 
-Мод-платформа для G2: темы, OSD, видео через USB/Wi-Fi, head tracking, HDMI-вход через внешнюю карту захвата. Нативный аналог и некоторые дополнительные функции находятся в тестировании; проверяйте доступность в конкретной публичной сборке. Интеграция с N3 и G3 не заявлена.
+Платформа для Goggles 2, встроенная в штатное меню: темы, цветные шрифты OSD, музыка, head tracking, трансляция по Wi-Fi и USB, HDMI-вход через карту захвата.
 
-- [Официальный сайт](https://halo.racecopter.io/)
+Аналог на четыре антенны вышел в публичную бету. Для установщика нужен бесплатный код доступа. Порт для Integra проходит закрытый тест; функций с Wi-Fi и Bluetooth там не будет, потому что в очках нет этих модулей. Часть возможностей на сайте помечена «coming soon»: в публичной сборке их ещё нет.
 
-## DJI Goggles N3: что действительно известно
+[Сайт](https://halo.racecopter.io/) · [Аналог](https://halo.racecopter.io/analog.html) · [Установщик](https://halo.racecopter.io/installer.html)
 
-!!! caution "Версия прошивки критична"
-    Известные методы root и нативного аналога относятся к 01.00.0900. В 01.00.1000 доступ, используемый этими модами, закрыт. Для более новых прошивок рабочий альтернативный способ в перечисленных проектах не подтверждён. Возможность отката не гарантирована.
+### Raven
 
-| Функция | Подтверждение для N3 |
-| --- | --- |
-| Root / ADB | Документирован на 01.00.0900 (OpenDJI, Tinkerglass) |
-| Нативный аналог 5,8 ГГц | Ограниченные аппаратные тесты (OpenN3Display, Tinkerglass); эксплуатационная надёжность не подтверждена |
-| DVR аналогового видео | Реализован в экспериментальных проектах; стабильность не гарантирована |
-| Экран Windows / симулятор | OpenN3Display на 01.00.0900; Shramko — экспериментально |
-| Вывод видеопотока из очков | Заявлен в YStreamer (внешняя Raspberry Pi 4B) |
-| Кастомные шрифты Betaflight / INAV | Подтверждённой поддержки не найдено |
-| Замена системных шрифтов DJI | Подтверждённой поддержки не найдено |
-| Head tracking для ПК | Подтверждённой поддержки не найдено |
-| Поддержка актуальных прошивок для root/аналога | Не подтверждена |
+Аналог для G3 на **v01.00.1600** с объединением четырёх антенн, поиском каналов и DVR. Ставится из браузера, есть временный режим. Своя среда запуска не уживается с другими мод-платформами; для Tinkerglass есть [отдельная альфа-сборка](https://github.com/raven-analog/tinkerglass-mod-raven), которую разработчики ещё не проверили на очках. N3 официально не поддерживается.
 
-## Другие репозитории
+[GitHub](https://github.com/raven-analog/raven) · [Установщик](https://github.com/raven-analog/raven-webflasher) · [Релизы](https://github.com/raven-analog/raven/releases)
 
-- [GxVRX](https://github.com/Twotoz/GxVRX) — G2: root, разработка аналогового приёма; готового аналога нет.
-- [AnalG3N](https://github.com/0x796935/AnalG3N) — архивирован; автор перешёл в Tinkerglass.
-- [Analog-N3](https://github.com/TamairNV/analog-n3) — прекращён как самостоятельный проект; разработка перенесена в Tinkerglass.
-- [WTFOS](https://github.com/fpv-wtf/wtfos) — для старых DJI FPV Goggles V1/V2; не поддерживает G2, G3 или N3. Не путайте DJI Goggles 2 и DJI FPV Goggles V2.
+### OpenGoggles
 
-## Дополнительные источники
+Аналог, меню, DVR, темы и звуки для G3 на **v01.00.1600**. Чтобы запускаться при включении, меняет штатный файл `gps.default.so` в `/vendor`, поэтому риск выше, чем у временных модов. Установщик для Windows сначала сохраняет копию файла.
 
-- [Oscar Liang — сравнение аналоговых модов](https://oscarliang.com/dji-goggles-mods/)
-- [Joshua Bardwell — обзор модификаций](https://www.fpvknowitall.com/dji-goggles-3-analog-mods-info-brief/)
+[GitHub](https://github.com/morrob955/OpenGoggles)
+
+### Shramko Analog FPV Link
+
+Альфа-версия аналога. На G3 с v01.00.1600 внутри работает приёмник Tinkerglass, для v01.00.1400 есть отдельный пакет. На N3 и G2 доступен только временный экспериментальный запуск.
+
+[GitHub](https://github.com/AndriiShramko/shramko-analog-fpv-link) · [Релизы](https://github.com/AndriiShramko/shramko-analog-fpv-link/releases)
+
+### OpenDJI
+
+Исследования радиомодулей, прошивок и интерфейса G2, G3 и N3, на которые опираются многие проекты из этого каталога. Полезен разработчикам. Если нужно просто летать на аналоге, выбирайте готовый мод.
+
+[GitHub](https://github.com/LAP87/OpenDJI)
+
+### OpenG3
+
+Темы, шрифты и цвета OSD, трансляция экрана на ПК и в OBS для G3. Моды загружаются при каждом включении. Аналога нет: автор может вернуться к нему в январе 2027 года.
+
+[GitHub](https://github.com/LeZed97/OpenG3)
+
+## HDZero и другие цифровые системы
+
+### OpenOFDM
+
+Мод для Tinkerglass: принимает видео HDZero на радиомодуль очков, без внешнего приёмника. Работает на G3 с v01.00.1600 и N3 с v01.00.0900. Разработчики предупреждают, что картинка может зависнуть и дрон можно потерять. Версия для N3 ещё более сырая, её просят ставить только тестеров.
+
+[Сайт и установщик](https://openofdm.org/) · [GitHub](https://github.com/OpenOFDM/openofdm)
+
+### fpvOS для Tinkerglass { #fpvos-tinkerglass }
+
+Ранняя альфа для приёма [fpvOS](https://github.com/gehee/fpvOS), открытой прошивки для цифровых систем на чипе AR8030: Caddx Ascent, BETAFPV P1, Skyzone, HGLRC. Со стоковой прошивкой передатчика мод не работает.
+
+На G3 с v01.00.1600 было несколько коротких полётов, и только с BETAFPV P1. Ascent и другие передатчики с модом не проверяли. На N3 с v01.00.0900 его запускали на столе на одних очках, готового пакета нет.
+
+!!! warning "очки не только принимают, но и передают"
+    До включения очков поставьте антенны на все разъёмы. На N3 мощность передатчика не регулируется, и защиты от перегрева нет.
+
+[GitHub](https://github.com/bkleiner/tinkerglass-mod-fpvos)
+
+### OpenIPC и Walksnail Avatar
+
+Моды для G3 только разрабатываются и живого видео пока не показывают: [g3-openipc](https://github.com/wdunn001/g3-openipc), [g3-walksnail](https://github.com/wdunn001/g3-walksnail).
+
+## Экран ПК и вывод видео
+
+### Shramko Goggles Link
+
+Показывает экран компьютера в очках по USB: симуляторы, видео, на G3 ещё и head tracking.
+
+- **G3:** работает на v01.00.1300, v01.00.1400 и v01.00.1600. У части владельцев установка не проходит, причина неизвестна.
+- **Integra:** работает, проверено на v01.09.0000.
+- **N3:** бета, только v01.00.0900 и v01.00.0400.
+- **G2:** бета.
+
+[GitHub](https://github.com/AndriiShramko/shramko-goggles-link)
+
+### Goggles Bridge
+
+Передаёт экран Windows или macOS в Goggles 2 и Integra через штатный режим DJI Virtual Flight. Прошивку не меняет. Автор проверял G2 на v01.11.0000, v01.12.0000 и v01.14.0000, Integra на v01.09.0000.
+
+[GitHub](https://github.com/Ammaar-Alam/goggles-bridge)
+
+### Goggles Cast
+
+Передаёт экран Windows в Goggles 2 и Integra по USB через DJI Virtual Flight, 60 или 100 Гц. Прошивку не меняет. Ставится обычным установщиком, Python не нужен, но нужен USB-драйвер из DJI Assistant 2 и кабель USB-A — USB-C. По Wi-Fi работает только на очках с HaloOS.
+
+[GitHub](https://github.com/baldden/goggles-cast) · [Релизы](https://github.com/baldden/goggles-cast/releases)
+
+### YMirror
+
+Показывает экран Android-телефона или компьютера в Goggles 2 и Integra по USB. Прошивку не меняет.
+
+[GitHub](https://github.com/YLabs-FPV/YMirror)
+
+### Goggles 2 Android Bridge
+
+Приложение для Android выводит в Goggles 2 экран или камеру телефона и картинку с USB-приёмника аналога. Взлом очков не нужен.
+
+[GitHub](https://github.com/devilcg/goggles2-android-bridge)
+
+### YStreamer
+
+Не мод, а программа для Raspberry Pi 4B. Забирает видео из G2, Integra, G3 или N3 по USB и отдаёт на HDMI, в браузер, RTSP, SRT, RTMP и UDP, умеет записывать.
+
+[Сайт и документация](https://ystreamer.yarosfpv.com/) · [GitHub](https://github.com/YLabs-FPV/YStreamer)
+
+## Инструменты для разработчиков
+
+### Toolya
+
+Root и ADB для G3 из браузера, захват экрана, управление интерфейсом. Проверен на v01.00.0900, v01.00.1500 и v01.00.1600.
+
+[Веб-интерфейс](https://toolya.dev/) · [GitHub](https://github.com/grom-labs/toolya)
+
+### N3 ROOT
+
+Программа для Windows: временный root на N3, темы, вывод видео из очков на ПК. Проверена на v01.00.0900, поддержка v01.00.1300 экспериментальная.
+
+[GitHub](https://github.com/E420Z/DJI-GOGGLE-N3-ADB-ROOT-SHELL-APP)
+
+### OpenG2
+
+Root для Goggles 2. Получают его на v01.05.0000, после чего очки можно обновить до v01.14.0000 с сохранением доступа. Весь путь автор прошёл один раз на одних очках. Аналога нет.
+
+[GitHub](https://github.com/unRealityWorks/OpenG2)
+
+## N3: какие прошивки подходят для модов { #dji-goggles-n3-что-действительно-известно }
+
+Коротко: **выпущенные моды рассчитаны на v01.00.0900**. Если они вам нужны сейчас, не обновляйтесь.
+
+| Прошивка N3 | Root | Моды |
+| --- | --- | --- |
+| v01.00.0900 | Есть | Работают выпущенные версии |
+| v01.00.1000, v01.00.1100, v01.00.1300 | Получен новым способом на одних очках | Не проверены |
+| v01.00.1500 | Получен новым способом | Tinkerglass и его аналог проверены на столе, но ещё не выпущены |
+
+Старый способ получить доступ в v01.00.1000 закрыли, поэтому OpenN3Display и другие моды просят не обновляться. В конце декабря 2026 года разработчики Tinkerglass нашли обход, который работает и на новых версиях. Поддержка v01.00.1500 [ждёт выпуска](https://github.com/tinkerglass-org/tinkerglass/pull/358), [аналог для неё](https://github.com/tinkerglass-org/tinkerglass-mod-analog/pull/93) ещё не проверяли в полёте. Новые версии модов Tinkerglass для N3 планируют выпускать только под v01.00.1500.
+
+**Можно ли откатиться?** Разработчик Tinkerglass вернул очки на v01.00.0900 и проверил на них моды. OpenDJI по файлам прошивок тоже пришёл к выводу, что до v01.00.1300 включительно защита от отката выключена, и советует DJI Assistant 2. Успешный пример пока один, поэтому это не гарантия.
+
+Источники: [поддержка v01.00.1500 в Tinkerglass и замеры на пяти прошивках](https://github.com/tinkerglass-org/tinkerglass/pull/358), [OpenN3Display](https://github.com/nitinbngowda/OpenN3Display#compatibility-and-safety), [разбор прошивок OpenDJI](https://github.com/LAP87/OpenDJI/blob/main/findings/firmware/zv300-firmware-matrix.md), [релизы DJI](https://www.dji.com/goggles-n3/downloads).
+
+## Закрытые, ранние и старые проекты
+
+- [AnalG3N](https://github.com/0x796935/AnalG3N): в архиве, автор перешёл в Tinkerglass.
+- [Analog-N3](https://github.com/TamairNV/analog-n3): прекращён, разработка продолжается в Tinkerglass. Перед переходом удалите старый мод.
+- [GxVRX](https://github.com/Twotoz/GxVRX): root для G2 на v01.05.0000, аналога пока нет.
+- [TWGlass](https://github.com/ArkanaDigital/TWGlass) и [G3 Fusion](https://github.com/perico85/g3-fusion): сборки на основе Tinkerglass со своими меню и темами.
+- [WTFOS](https://github.com/fpv-wtf/wtfos): для старых DJI FPV Goggles V1 и V2. Goggles 2, Integra и Goggles 3 не поддерживает. Не путайте Goggles 2 и FPV Goggles V2.
+
+## Обзоры
+
+- [Oscar Liang: сравнение аналоговых модов для G3, N3, G2 и Integra](https://oscarliang.com/dji-goggles-mods/), обновлено 29.12.2026
+- [Joshua Bardwell: обзор модов](https://www.fpvknowitall.com/dji-goggles-3-analog-mods-info-brief/), обновлено 14.12.2026
 - [Mads Tech FPV Wiki](https://fpvwiki.co.uk/dji-goggles-3-hacks-mods)
-- [DJI Goggles N3 — официальные обновления и загрузки](https://www.dji.com/goggles-n3/downloads)
 
-Сведения сверены с документацией и публикациями разработчиков, а не с собственными испытаниями. Если нашли ошибку или есть подтверждённый тест конкретной модели и прошивки, сообщите в [сообщество DJI FPV RU](https://t.me/djifpvru) или создайте [Issue](https://github.com/benmozes/djifpvdocs/issues).
+Нашли ошибку или проверили мод на своих очках? Напишите в [чат DJI FPV RU](https://t.me/djifpvru) или создайте [Issue](https://github.com/benmozes/djifpvdocs/issues). Укажите модель и версию прошивки.

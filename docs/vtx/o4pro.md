@@ -19,26 +19,26 @@ description: Актуальная прошивка, спеки, совмести
 
 ### актуальная прошивка
 !!! danger ""
-    :material-battery-plus-outline:{ .red_cross } для активации и калибровки камеры, в случае замены, необходимо внешнее питание
+    :material-battery-plus-outline:{ .red_cross } для активации и для калибровки камеры после замены нужно внешнее питание
 !!! success ""
-    :material-usb-c-port:{ .green_check } для прошивки достаточно питания от USB
+    :material-usb-c-port:{ .green_check } для прошивки хватит питания от USB
 !!! warning ""
-    :material-microsoft-windows: если есть проблемы с активацией юнита, проверьте что у вашей учетной записи есть права администратора
+    :material-microsoft-windows: если юнит не активируется, проверьте, что у вашей учётной записи есть права администратора
 
-- v01.00.03.00
+- v01.00.08.00
 - рекомендуемый софт для прошивки - <a href="https://www.dji.com/downloads/softwares/dji-assistant-2-consumer-drones-series" target="_blank">DJI Assistant 2 (Consumer Drones Series):octicons-link-external-16:</a>
     - [зеркало](https://www.djifpv.ru/knowledge_base/dji_assistant/#dji-assistant-2-consumer-drone-series) :material-file-download-outline:
 
-### официальные инструкции от  DJI
+### официальные инструкции от DJI
 
 см. [туториалы](https://www.djifpv.ru/knowledge_base/dji_tutorials/)
 
 ### ключевые параметры
 ??? abstract "список параметров"
     1. **Вес**
-        - Air Unit (без модуля камеры): 15.6 гр
-        - Air Unit (включая модуль камеры): 32 гр
-        - антенна: ~2.1 гр (каждая)
+        - Air Unit (без модуля камеры): 15.6 г
+        - Air Unit (включая модуль камеры): 32 г
+        - антенна: ~2.1 г (каждая)
     2. **Размеры**
         - передатчик: 33.5×33.5×13 мм
         - камера: 25.55×20×23.30 мм
@@ -50,7 +50,7 @@ description: Актуальная прошивка, спеки, совмести
         - 5.725-5.850 ГГц
     4. **Мощность передачи (EIRP[^2])**
         - <33 dBm (FCC) ~2Вт
-        - максимальная мощность доступная для выбора -1200мВт
+        - максимальная мощность доступная для выбора - 1200мВт
     5. **Формат передачи видео в очки**
         - 1080P@30/48/50/60/100fps
     6. **Каналы**
@@ -112,7 +112,7 @@ description: Актуальная прошивка, спеки, совмести
     * :material-link:{ .green_check } DJI Goggles Integra[^5]
     * :material-link:{ .green_check } DJI Goggles 3
     * :material-link:{ .green_check } DJI Goggles N3
-* апппаратура управления:
+* аппаратура управления:
     * :material-link-off:{ .red_cross } FPV Remote Controller 
     * :material-link:{ .green_check } FPV Remote Controller 2[^6]
     * :material-link:{ .green_check } FPV Remote Controller 3[^7]
@@ -121,7 +121,7 @@ description: Актуальная прошивка, спеки, совмести
 
 ### схема подключения
 
-распиновкa DJI o4 Pro Air Unit 
+распиновка DJI o4 Pro Air Unit 
 
 <figure markdown="span">
 ![Image title](./images/o4pro_wiring_light.png){ width="100%" .on-glb }
@@ -133,9 +133,9 @@ description: Актуальная прошивка, спеки, совмести
 * <a href="https://storage.yandexcloud.net/djifpv.ru/dji-o4-air-unit-pro.zip" target="_blank">зеркало</a>
 
 [^1]: не для всех регионов
-[^2]: EIRP это мощность передатчика за антенной, по методикам определения FCC
+[^2]: EIRP — мощность после антенны, с учётом её усиления, по методике FCC
 [^3]: При включенной стабилизации RockSteady доступен только нормальный (Standard) угол камеры
-[^4]: с частично урезанным функционалом в виде отсутствия race mode и 60MHz ширины канала (60Mbit) 
-[^5]: с частично урезанным функционалом в виде отсутствия race mode и 60MHz ширины канала (60Mbit) 
+[^4]: с ограничениями: нет race mode и канала шириной 60 MHz (60 Mbit) 
+[^5]: с ограничениями: нет race mode и канала шириной 60 MHz (60 Mbit) 
 [^6]: при работе с очками Goggles 2/Integra
 [^7]: при работе с очками Goggles 3/Goggles N3

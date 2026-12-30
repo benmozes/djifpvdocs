@@ -7,7 +7,7 @@
 
 ## 📦 Установка
 
-Для локального просмотра и редактирования документации требуется **Python 3.8+** и `pip`.
+Для локального просмотра и редактирования документации требуется **Python 3.10+** и `pip`.
 
 ```bash
 # 1. Клонируйте репозиторий
@@ -15,13 +15,13 @@ git clone https://github.com/benmozes/djifpvdocs.git
 cd djifpvdocs
 
 # 2. Создайте виртуальное окружение
-python3 -m venv venv
+python3 -m venv .venv
 
 # 3. Активируйте его
 # Windows:
-venv\Scripts\activate
+.venv\Scripts\activate
 # macOS / Linux:
-source venv/bin/activate
+source .venv/bin/activate
 
 # 4. Установите зависимости
 pip install -r requirements.txt
@@ -31,11 +31,11 @@ pip install -r requirements.txt
 
 ## 🚀 Использование
 
-Если проект построен на **MkDocs** (например, для генерации статического сайта):
+Сайт собирается с помощью [Zensical](https://zensical.org/), настройки лежат в `mkdocs.yml`:
 
 ```bash
 # Локальный предпросмотр
-mkdocs serve
+zensical serve
 ```
 
 После этого откройте [http://localhost:8000](http://localhost:8000) в браузере, чтобы увидеть документацию.
@@ -49,10 +49,10 @@ djifpvdocs/
 │
 ├── docs/                 # Основные markdown-файлы с документацией
 ├── images/               # Изображения и схемы
-├── mkdocs.yml            # Конфигурация MkDocs (если используется)
+├── mkdocs.yml            # Конфигурация сайта (читает Zensical)
 ├── requirements.txt      # Список зависимостей
 ├── README.md             # Этот файл :)
-└── venv/                 # (локальное окружение, не коммитить)
+└── .venv/                # (локальное окружение, не коммитить)
 ```
 
 ---

@@ -9,20 +9,20 @@ glightbox: true
 
 <div class="gallery-grid">
 
-  <a href="../images/o4pro_main.jpg"
+  <a href="images/o4pro_main.jpg"
      class="glightbox"
      data-gallery="o4pro_coating"
      title="o4 Air unit Pro">
-    <img src="../images/o4pro_main_thumb.jpg"
+    <img src="images/o4pro_main_thumb.jpg"
          alt="Превью 1"
          style="width:100%">
   </a>
 
-  <a href="../images/o4pro_cam.jpg"
+  <a href="images/o4pro_cam.jpg"
      class="glightbox"
      data-gallery="o4pro_coating"
      title="o4 Air unit Pro Camera">
-    <img src="../images/o4pro_cam_thumb.jpg"
+    <img src="images/o4pro_cam_thumb.jpg"
          alt="Превью 2"
          style="width:100%">
   </a>
@@ -30,19 +30,19 @@ glightbox: true
 </div>
 
 !!! danger ""
-    Все манипуляции вы делаете на свой страх и риск. Данный мануал для тех, кто сомневается как именно и что именно покрывать от влаги.
+    Всё, что описано ниже, вы делаете на свой страх и риск. Инструкция для тех, кто сомневается, что именно и как покрывать от влаги.
 
-С завода плата О4 покрыта лаком, но есть непокрытые места (например под BGA чипами есть зазоры), а также лак имеет свойство трескаться под воздействием микро-деформаций платы. 
+С завода плата o4 покрыта лаком, но местами он не достаёт (например, под BGA-чипами есть зазоры) и трескается от микродеформаций платы. 
 
-В данном примере использовался B7000 (Zhanlida). Тюбик должен быть свежим, и клей должен легко выдавливаться. Ключевой подход - не "заливать" плату клеем, а наносить тонким слоем. 
+В данном примере использовался B7000 (Zhanlida). Берите свежий тюбик, из которого клей легко выдавливается. Наносите его тонким слоем, не заливайте плату. 
 
 !!! warning ""
-    Избегайте попадания клея на разъемы, кнопки, и внутрь коннекторов.
+    Следите, чтобы клей не попал на разъёмы, кнопки и внутрь коннекторов.
 
-Зеленым помечены области для герметзации.
+Зеленым помечены области для герметизации.
 
 !!! tip ""
-    Юнит нужно разобрать до состояния на фото. Остатки термопасты с платы нужно переместить на крышку. И перед нанесением Б7000 желательно обезжирить плату спиртом. 
+    Юнит нужно разобрать до состояния на фото. Остатки термопасты перенесите с платы на крышку. Перед нанесением B7000 плату лучше обезжирить спиртом. 
     <figure markdown="span">
         ![Image title](./images/o4pro.jpg){ width="100%" .on-glb }
         <figcaption>разобранный o4 pro</figcaption>
@@ -52,29 +52,29 @@ glightbox: true
 ### точки нанесения
 <div class="gallery-grid">
 
-  <a href="../images/o4pro_cam_1_mark.jpg"
+  <a href="images/o4pro_cam_1_mark.jpg"
      class="glightbox"
      data-gallery="o4pro_camera_mark"
      title="o4 Air unit Pro Camera — маркировка">
-    <img src="../images/o4pro_cam_1_mark_small.jpg"
+    <img src="images/o4pro_cam_1_mark_small.jpg"
          alt="Превью 1"
          style="width:100%">
   </a>
 
-  <a href="../images/o4pro_cam_2_mark.jpg"
+  <a href="images/o4pro_cam_2_mark.jpg"
      class="glightbox"
      data-gallery="o4pro_camera_mark"
      title="o4 Air unit Pro Camera — маркировка">
-    <img src="../images/o4pro_cam_2_mark_small.jpg"
+    <img src="images/o4pro_cam_2_mark_small.jpg"
          alt="Превью 2"
          style="width:100%">
   </a>
 
-  <a href="../images/o4pro_cam_3_mark.jpg"
+  <a href="images/o4pro_cam_3_mark.jpg"
      class="glightbox"
      data-gallery="o4pro_camera_mark"
      title="o4 Air unit Pro Camera — маркировка">
-    <img src="../images/o4pro_cam_3_mark_small.jpg"
+    <img src="images/o4pro_cam_3_mark_small.jpg"
             alt="Превью 3"
             style="width:100%">
   </a>
@@ -85,20 +85,20 @@ glightbox: true
 
 <div class="gallery-grid">
 
-  <a href="../images/o4_pro_cam_result1.jpg"
+  <a href="images/o4_pro_cam_result1.jpg"
      class="glightbox"
      data-gallery="o4pro_coating"
      title="o4 Air unit Pro Camera">
-    <img src="../images/o4_pro_cam_result1_thumb.jpg"
+    <img src="images/o4_pro_cam_result1_thumb.jpg"
          alt="Превью 1"
          style="width:100%">
   </a>
 
-  <a href="../images/o4_pro_cam_result2.jpg"
+  <a href="images/o4_pro_cam_result2.jpg"
      class="glightbox"
      data-gallery="o4pro_coating"
      title="o4 Air unit Pro Camera">
-    <img src="../images/o4_pro_cam_result2_thumb.jpg"
+    <img src="images/o4_pro_cam_result2_thumb.jpg"
          alt="Превью 2"
          style="width:100%">
   </a>
@@ -109,29 +109,29 @@ glightbox: true
 ### точки нанесения
 <div class="gallery-grid">
 
-  <a href="../images/o4unit_d_mark1.jpg"
+  <a href="images/o4unit_d_mark1.jpg"
      class="glightbox"
      data-gallery="o4pro_co4pro_unit_markamera_mark"
      title="o4Pro Air unit — маркировка">
-    <img src="../images/o4unit_d_mark1_thumb.jpg"
+    <img src="images/o4unit_d_mark1_thumb.jpg"
          alt="Превью 1"
          style="width:100%">
   </a>
 
-  <a href="../images/o4unit_d_mark2.jpg"
+  <a href="images/o4unit_d_mark2.jpg"
      class="glightbox"
      data-gallery="o4pro_unit_mark"
      title="o4Pro Air unit — маркировка">
-    <img src="../images/o4unit_d_mark2_thumb.jpg"
+    <img src="images/o4unit_d_mark2_thumb.jpg"
          alt="Превью 2"
          style="width:100%">
   </a>
 
-  <a href="../images/o4unit_d_mark3.jpg"
+  <a href="images/o4unit_d_mark3.jpg"
      class="glightbox"
      data-gallery="o4pro_unit_mark"
      title="o4Pro Air unit — маркировка">
-    <img src="../images/o4unit_d_mark3_thumb.jpg"
+    <img src="images/o4unit_d_mark3_thumb.jpg"
             alt="Превью 3"
             style="width:100%">
   </a>
@@ -142,33 +142,33 @@ glightbox: true
 
 <div class="gallery-grid">
 
-  <a href="../images/o4unit_d_result1.jpg"
+  <a href="images/o4unit_d_result1.jpg"
      class="glightbox"
      data-gallery="o4pro_unit_result"
      title="o4Pro Air unit — результат">
-    <img src="../images/o4unit_d_result1_thumb.jpg"
+    <img src="images/o4unit_d_result1_thumb.jpg"
          alt="Превью 1"
          style="width:100%">
   </a>
 
-  <a href="../images/o4unit_d_result2.jpg"
+  <a href="images/o4unit_d_result2.jpg"
      class="glightbox"
      data-gallery="o4pro_unit_result"
      title="o4Pro Air unit — результат">
-    <img src="../images/o4unit_d_result2_thumb.jpg"
+    <img src="images/o4unit_d_result2_thumb.jpg"
          alt="Превью 2"
          style="width:100%">
   </a>
 
-  <a href="../images/o4unit_d_result3.jpg"
+  <a href="images/o4unit_d_result3.jpg"
      class="glightbox"
      data-gallery="o4pro_unit_result"
      title="o4Pro Air unit — результат">
-    <img src="../images/o4unit_d_result3_thumb.jpg"
+    <img src="images/o4unit_d_result3_thumb.jpg"
             alt="Превью 3"
             style="width:100%">
   </a>
 
 </div>
 
-После завершения - дать высохнуть 2-3 часа и собрать юнит.
+Дать клею высохнуть 2–3 часа и собрать юнит.

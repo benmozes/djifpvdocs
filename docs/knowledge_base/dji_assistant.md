@@ -8,7 +8,7 @@ description: приложение для активации и прошивки
 ### зеркало для скачивания
 * :material-microsoft-windows: V2.1.40 <a href="https://storage.yandexcloud.net/djifpv.ru/DJI%20Assistant%202(Consumer%20Drones%20Series)%202.1.40.zip" target="_blank">скачать файл</a> 
 !!! warning ""
-    :material-microsoft-windows: если есть проблемы с активацией юнита, проверьте что у вашей учетной записи есть права администратора
+    :material-microsoft-windows: если юнит не активируется, проверьте, что у вашей учётной записи есть права администратора
 * :material-apple: V2.1.40 <a href="https://storage.yandexcloud.net/djifpv.ru/DJI%20Assistant%202(Consumer%20Drones%20Series)%202.1.40.pkg" target="_blank">скачать файл</a> 
 
 ### список совместимых девайсов
@@ -22,7 +22,7 @@ description: приложение для активации и прошивки
 
 ## DJI Assistant 2 (DJI FPV series)
 !!! warning 
-    обновление ассистента и сопутствующих девайсов прекращено
+    DJI больше не обновляет этот ассистент и устройства, которые с ним работают
 
 ### зеркало для скачивания
 * :material-microsoft-windows: V2.1.2 <a href="https://storage.yandexcloud.net/djifpv.ru/DJI%2BAssistant%2B2%2B(DJI%2BFPV%2Bseries)%2B2.1.2.zip" target="_blank">скачать файл</a>

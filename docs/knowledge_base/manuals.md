@@ -1,7 +1,7 @@
 ---
 icon: material/file-document-multiple-outline
 title: Мануалы
-description: PDF документация DJI залитая на зеркало для удобного доступа
+description: PDF-инструкции DJI на нашем зеркале
 glightbox: true
 ---
 
