@@ -74,6 +74,14 @@ description: Актуальная прошивка, спеки, совмести
     16. **GPS**
         - да[^6]
 
+### расположение антенн
+
+<figure markdown="span">
+  ![Антенны DJI Goggles Integra — 2 × TX/RX, 2 × RX](./images/goggles_integra_antennas_light.webp#only-light){ width="85%" }
+  ![Антенны DJI Goggles Integra — 2 × TX/RX, 2 × RX](./images/goggles_integra_antennas_dark.webp#only-dark){ width="85%" }
+  <figcaption>TX/RX — приём и передача, RX — только приём. Расположение антенн показано схематично.</figcaption>
+</figure>
+
 ### audeince mode/broadcast (трансляция)
 * :material-link-off:{ .red_cross }  DJI FPV Goggles
 * :material-link:  DJI FPV Goggles V2
