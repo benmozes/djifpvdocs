@@ -23,7 +23,7 @@ description: 'Какие моды ставить на Goggles 2, Integra, 3 и N
 | --- | --- | --- | --- |
 | Goggles 3 | v01.00.1600 | [Tinkerglass](#tinkerglass), [Raven](#raven) | [Shramko Goggles Link](#shramko-goggles-link), Tinkerglass |
 | Goggles N3 | v01.00.0900 | [OpenN3Display](#openn3display), [Tinkerglass](#tinkerglass) | [OpenN3Display](#openn3display) |
-| Goggles 2 | зависит от мода | [HaloOS](#haloos), публичная бета | [Goggles Bridge](#goggles-bridge), без взлома |
+| Goggles 2 | зависит от мода | [HaloOS](#haloos), бета по коду доступа | [Goggles Bridge](#goggles-bridge), без взлома |
 | Goggles Integra | зависит от мода | [HaloOS](#haloos), закрытый тест | [Goggles Bridge](#goggles-bridge), без взлома |
 
 Прошивки от 24.12.2026 выпущенные аналоговые моды пока не поддерживают:
@@ -59,11 +59,11 @@ description: 'Какие моды ставить на Goggles 2, Integra, 3 и N
 
 | Функция | G3 | N3 | G2 | Integra |
 | --- | --- | --- | --- | --- |
-| Экран ПК в очках | Shramko, Tinkerglass | OpenN3Display, Shramko (бета), [PC Sim N3](https://github.com/vsserafim/tinkerglass-mod-pcsim-n3) | Goggles Bridge, [Goggles Cast](#goggles-cast), YMirror, HaloOS | Goggles Bridge, Goggles Cast, YMirror, Shramko |
+| Экран ПК в очках | Shramko, Tinkerglass, OpenG3 | OpenN3Display, Shramko (бета), N3 ROOT, [PC Sim N3](https://github.com/vsserafim/tinkerglass-mod-pcsim-n3) | Goggles Bridge, [Goggles Cast](#goggles-cast), YMirror, HaloOS | Goggles Bridge, Goggles Cast, YMirror, Shramko |
 | Head tracking для ПК | Shramko, Tinkerglass | — | HaloOS | HaloOS (тест) |
 | Шрифты OSD | Tinkerglass, [OpenG3](#openg3) | [N3 Font](https://github.com/Claus-GS/n3-FontPicker) (тест) | HaloOS | — |
 | Темы и фон | Tinkerglass, OpenG3 | Tinkerglass | HaloOS | HaloOS (тест) |
-| Видео из очков наружу | [YStreamer](#ystreamer), OpenG3, [FPV Studio](https://github.com/knpuma/goggle-3-liveview), [IM-LINK](https://github.com/IMFPV/IM-LINK) | YStreamer, [N3 ROOT](#n3-root) | YStreamer, HaloOS | YStreamer |
+| Видео из очков наружу | [YStreamer](#ystreamer), Tinkerglass, OpenG3, [FPV Studio](https://github.com/knpuma/goggle-3-liveview), [IM-LINK](https://github.com/IMFPV/IM-LINK), [IM-TAP](https://github.com/IMFPV/IM-TAP) | YStreamer, [N3 ROOT](#n3-root) | YStreamer, HaloOS | YStreamer, IM-TAP |
 
 ## Мод-платформы и аналог
 
@@ -73,6 +73,13 @@ description: 'Какие моды ставить на Goggles 2, Integra, 3 и N
 
 - **G3, v01.00.1600.** Аналог с объединением четырёх антенн разработчики считают стабильным. Есть шрифты OSD, темы, фон, звуки, экран ПК, трансляция на ПК, OpenTrack.
 - **N3, пока только v01.00.0900.** Поддержка экспериментальная, версия для v01.00.1500 готовится. Для N3 заявлены [аналог](https://github.com/tinkerglass-org/tinkerglass-mod-analog), [фон](https://github.com/tinkerglass-org/tinkerglass-mod-background), [темы](https://github.com/tinkerglass-org/tinkerglass-mod-themes), [список дронов](https://github.com/tinkerglass-org/tinkerglass-mod-aircraft-list) и [мелкие улучшения](https://github.com/tinkerglass-org/tinkerglass-mod-qol). Шрифты OSD, звуки и экран ПК выпущены только для G3. По данным Oscar Liang, аналог для N3 есть в сборке для разработки, а не на основном сайте.
+
+Интересные моды других авторов. Если мода нет в каталоге установщика, его можно добавить по ссылке в режиме разработчика:
+
+- [Whoop Gates](https://github.com/Quintin-Online/tinkerglass-mod-whoopgates): виртуальные гоночные ворота по распечатанным меткам, G3 и N3, бета.
+- [ELRS Backpack](https://github.com/FLORIANSV35/tinkerglass-mod-backpack): head tracking и смена канала через аппаратуру с ExpressLRS, G3, бета.
+- [AirDrop](https://github.com/Quintin-Online/tinkerglass-mod-airdrop): скачивание записей с SD-карты по Wi-Fi, G3, бета.
+- [RAW stream](https://github.com/felizey/tinkerglass-mod-raw-stream): видео с дрона на ПК без пережатия, G3. С H.265 бывают артефакты, лучше H.264.
 
 [Сайт и установщик](https://tinkerglass.org/) · [GitHub](https://github.com/tinkerglass-org/tinkerglass) · [Что проверено на очках](https://github.com/tinkerglass-org/tinkerglass/blob/main/docs/safety.md) · [Моды на GitHub](https://github.com/topics/tinkerglass-mod)
 
@@ -88,7 +95,11 @@ description: 'Какие моды ставить на Goggles 2, Integra, 3 и N
 
 Платформа для Goggles 2, встроенная в штатное меню: темы, цветные шрифты OSD, музыка, head tracking, трансляция по Wi-Fi и USB, HDMI-вход через карту захвата.
 
-Аналог на четыре антенны вышел в публичную бету. Для установщика нужен бесплатный код доступа. Порт для Integra проходит закрытый тест; функций с Wi-Fi и Bluetooth там не будет, потому что в очках нет этих модулей. Часть возможностей на сайте помечена «coming soon»: в публичной сборке их ещё нет.
+- **Аналог на G2.** Принимает на четыре антенны, но пока есть только в тестовой версии: в обычную публичную сборку, по словам разработчиков, он войдёт со следующим выпуском. По данным Oscar Liang, бета открыта всем, нужен бесплатный код доступа.
+- **Integra.** Идёт закрытый тест. Функций с Wi-Fi и Bluetooth не будет, потому что в очках нет этих модулей.
+- **Установка перепрошивает очки.** При первой настройке G2 установщик в несколько шагов ставит нужную версию прошивки. Не отключайте USB и питание, пока он не закончит.
+
+Возможности с пометкой «coming soon» на сайте есть только в тестовой версии. Через тот же установщик можно получить root на юнитах o4 и o4 Pro.
 
 [Сайт](https://halo.racecopter.io/) · [Аналог](https://halo.racecopter.io/analog.html) · [Установщик](https://halo.racecopter.io/installer.html)
 
@@ -106,7 +117,11 @@ description: 'Какие моды ставить на Goggles 2, Integra, 3 и N
 
 ### Shramko Analog FPV Link
 
-Альфа-версия аналога. На G3 с v01.00.1600 внутри работает приёмник Tinkerglass, для v01.00.1400 есть отдельный пакет. На N3 и G2 доступен только временный экспериментальный запуск.
+Альфа-версия аналога.
+
+- **G3:** для v01.00.1600 автор советует v0.6.0, внутри работает приёмник Tinkerglass. Для v01.00.1400 есть отдельный пакет.
+- **N3:** пакет v0.7.0 для v01.00.0900 работает до выключения очков и принимает на две антенны. У автора нет N3, сам он этот пакет не проверял.
+- **G2:** тоже только временный запуск, сначала нужен root через [OpenG2](#openg2).
 
 [GitHub](https://github.com/AndriiShramko/shramko-analog-fpv-link) · [Релизы](https://github.com/AndriiShramko/shramko-analog-fpv-link/releases)
 
@@ -118,7 +133,9 @@ description: 'Какие моды ставить на Goggles 2, Integra, 3 и N
 
 ### OpenG3
 
-Темы, шрифты и цвета OSD, трансляция экрана на ПК и в OBS для G3. Моды загружаются при каждом включении. Аналога нет: автор может вернуться к нему в январе 2027 года.
+Темы, шрифты и цвета OSD, экран ПК в очках, трансляция на ПК и в OBS. Только для G3 на **v01.00.1600**, нужен компьютер с Windows.
+
+Чтобы моды загружались при каждом включении, установщик меняет одну из библиотек DJI. Исходную он сохраняет и возвращает при удалении. Автор проверял мод только с Avata 2, работу с o4 Pro и другими юнитами не проверял. Аналога нет, автор может вернуться к нему в январе 2027 года.
 
 [GitHub](https://github.com/LeZed97/OpenG3)
 
@@ -189,19 +206,19 @@ description: 'Какие моды ставить на Goggles 2, Integra, 3 и N
 
 ### YMirror
 
-Показывает экран Android-телефона или компьютера в Goggles 2 и Integra по USB. Прошивку не меняет.
+Показывает экран Android-телефона или компьютера в Goggles 2 и Integra по USB. Прошивку не меняет. Готовых сборок пока нет, приложение нужно собирать из исходников. Если это не подходит, возьмите [Goggles Bridge](#goggles-bridge) или [Goggles Cast](#goggles-cast).
 
 [GitHub](https://github.com/YLabs-FPV/YMirror)
 
 ### Goggles 2 Android Bridge
 
-Приложение для Android выводит в Goggles 2 экран или камеру телефона и картинку с USB-приёмника аналога. Взлом очков не нужен.
+Приложение для Android выводит в Goggles 2 экран или камеру телефона, картинку с USB-приёмника аналога или с карты захвата HDMI. Работает через DJI Virtual Flight, взлом очков не нужен.
 
-[GitHub](https://github.com/devilcg/goggles2-android-bridge)
+[GitHub](https://github.com/devilcg/goggles2-android-bridge) · [Релизы](https://github.com/devilcg/goggles2-android-bridge/releases)
 
 ### YStreamer
 
-Не мод, а программа для Raspberry Pi 4B. Забирает видео из G2, Integra, G3 или N3 по USB и отдаёт на HDMI, в браузер, RTSP, SRT, RTMP и UDP, умеет записывать.
+Не мод, а программа для Raspberry Pi 4B. Забирает видео из G2, Integra, G3 или N3 по USB и отдаёт на HDMI, в браузер, RTSP, SRT, RTMP и UDP, умеет записывать. Очки V1 и V2 поддерживает экспериментально.
 
 [Сайт и документация](https://ystreamer.yarosfpv.com/) · [GitHub](https://github.com/YLabs-FPV/YStreamer)
 
@@ -215,7 +232,9 @@ Root и ADB для G3 из браузера, захват экрана, упра
 
 ### N3 ROOT
 
-Программа для Windows: временный root на N3, темы, вывод видео из очков на ПК. Проверена на v01.00.0900, поддержка v01.00.1300 экспериментальная.
+Программа для Windows: root на N3 до перезагрузки, темы, экран ПК в очках и вывод видео из очков на ПК. Проверена на v01.00.0900, поддержка v01.00.1300 экспериментальная.
+
+Автор предупреждает: запись в системный раздел `/system` превращает очки в кирпич, и способа восстановить их нет. Сама программа туда не пишет.
 
 [GitHub](https://github.com/E420Z/DJI-GOGGLE-N3-ADB-ROOT-SHELL-APP)
 
