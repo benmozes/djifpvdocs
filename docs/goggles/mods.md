@@ -52,6 +52,7 @@ description: 'Какие моды ставить на Goggles 2, Integra, 3 и N
 | Проект | Что принимает | G3 | N3 |
 | --- | --- | --- | --- |
 | [OpenOFDM](#openofdm) | HDZero | Тест | Тест |
+| [Open Avatar](#open-avatar) | Walksnail Avatar | Тест | — |
 | [fpvOS для Tinkerglass](#fpvos-tinkerglass) | Ascent, BETAFPV P1 и другие на чипе AR8030, прошитые в fpvOS | Тест | Тест, только своя сборка |
 
 ### Экран ПК, OSD, темы и вывод видео
@@ -140,9 +141,26 @@ description: 'Какие моды ставить на Goggles 2, Integra, 3 и N
 
 [GitHub](https://github.com/bkleiner/tinkerglass-mod-fpvos)
 
-### OpenIPC и Walksnail Avatar
+### Open Avatar
 
-Моды для G3 только разрабатываются и живого видео пока не показывают: [g3-openipc](https://github.com/wdunn001/g3-openipc), [g3-walksnail](https://github.com/wdunn001/g3-walksnail).
+Мод для Tinkerglass: принимает видео Walksnail Avatar на радиомодуль G3, без внешнего приёмника. Работает только на G3 с v01.00.1600. Это альфа-версия, первая сборка вышла 29.12.2026.
+
+**Живое видео есть, но пока только на столе.** Автор проверял мод на одних очках с двумя передатчиками Moonlight, на расстоянии в несколько метров. В полёте мод не испытывали, другие передатчики Avatar тоже.
+
+По замерам автора:
+
+- картинка 1080p60 или 720p100, задержка от камеры до экрана около 34 мс;
+- работают привязка, смена канала, настройки камеры и OSD из Betaflight;
+- при сильных помехах картинка может рассыпаться, а после потери связи возвращается примерно за 4 секунды.
+
+!!! warning "очки не только принимают, но и передают"
+    До включения очков поставьте антенны на все разъёмы. Не ставьте мод вместе с fpvOS: оба занимают радиомодуль.
+
+[GitHub](https://github.com/Rockthecasbahh/open-avatar) · [Релизы](https://github.com/Rockthecasbahh/open-avatar/releases)
+
+### OpenIPC
+
+Мод для G3 [g3-openipc](https://github.com/wdunn001/g3-openipc) только разрабатывается: на очках его ещё не запускали, видео он не показывает.
 
 ## Экран ПК и вывод видео
 
