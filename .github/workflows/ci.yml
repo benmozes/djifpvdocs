@@ -1,4 +1,4 @@
-name: ci 
+name: ci
 on:
   push:
     branches:
@@ -9,22 +9,12 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-python@v4
-        with:
-          python-version: 3.x
-      - uses: actions/cache@v4
-        with:
-          key: ${{ github.ref }}
-          path: .cache
-      - uses:  actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - run: pip install mkdocs
-      - run: pip install mkdocs-material
-      - run: pip install neoteroi-mkdocs
-      - run: pip install pillow cairosvg
-      - run: pip install mkdocs-git-revision-date-localized-plugin
-      - run: pip install "mkdocs-material[imaging]"
-      - run: pip install mkdocs-glightbox
-      - run: mkdocs gh-deploy --force
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - run: pip install -r requirements.txt
+      - run: zensical build --clean
+      - run: ghp-import --no-jekyll --push --force site

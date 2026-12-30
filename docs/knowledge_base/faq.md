@@ -7,6 +7,8 @@ glightbox: true
 
 ## какие лимиты дальности?
 !!! tip ""
+    Результаты замеров в режиме FCC.
+
     | Air Unit                     |             FPV Goggles |       FPV Goggles V2 |       Goggles 2/Integra |       Goggles 3 |       Goggles N3 |
     |:-----------------------------|------------------------:|----------------------:|-------------------------:|-----------------:|------------------:|
     |     FPV Air Unit/Caddx Vista |                 13.4км |               13.4км |                    30км |              ❌ |               ❌ |
@@ -24,16 +26,16 @@ glightbox: true
 !!! tip ""
     см. [DJI Assistant 2](dji_assistant.md)
 
-    !!! note "если у тебя первое поколение железа:"
+    !!! note "для первого поколения:"
 
         * DJI Air Unit
         * Caddx Vista
         * DJI FPV Goggles
         * DJI FPV Goggles V2
 
-        скачивай [DJI Assistant 2 (DJI FPV series)](dji_assistant.md#dji-assistant-2-dji-fpv-series)
+        скачайте [DJI Assistant 2 (DJI FPV series)](dji_assistant.md#dji-assistant-2-dji-fpv-series)
 
-    !!! note "если у тебя второе и выше поколение железа:"
+    !!! note "для второго и третьего поколения:"
 
         * DJI o3 Air Unit
         * DJI o4 Air Unit
@@ -43,7 +45,7 @@ glightbox: true
         * DJI Goggles 3
         * DJI Goggles N3
 
-        скачивай [DJI Assistant 2 (Consumer Drone Series)](dji_assistant.md#dji-assistant-2-consumer-drone-series)
+        скачайте [DJI Assistant 2 (Consumer Drone Series)](dji_assistant.md#dji-assistant-2-consumer-drone-series)
 
 ## можно ли заменить антенны на очках?
 !!! tip ""
@@ -67,11 +69,11 @@ glightbox: true
 
     !!! note ""
         он же I-PEX MHF I, IPEX1, IPX1, MHF, MHF I, MHF1, AMC, MCRF, GS, TXR, UM, UMC, UMCX, ultra-miniature coaxial
-## какой разъем антенны на очках
+## какой разъём антенны на очках? { #какой-разъем-антенны-на-очках }
 !!! tip ""
-    см.[можно ли заменить антенны на очках?](#можно-ли-заменить-антенны-на-очках)
+    см. [можно ли заменить антенны на очках?](#можно-ли-заменить-антенны-на-очках)
 
-## как сделать хак?
+## как снять ограничение мощности (FCC hack)? { #как-сделать-хак }
 !!! tip ""
     см. [FCC hack](fcc.md#fcc-hack)
 
@@ -79,17 +81,17 @@ glightbox: true
 !!! tip ""
     см. [Настройка OSD](osd.md#настройка-osd)
 
-## можно ли заменить coaxial шлейфы o4 и o4 pro?
-!!! success "можно"
-    они одинаковые по распиновке
+## взаимозаменяемы ли коаксиальные шлейфы o4 и o4 Pro? { #можно-ли-заменить-coaxial-шлейфы-o4-и-o4-pro }
+!!! success "да"
+    разъёмы и распиновка одинаковые, отличается только длина: 50 мм у o4 и 130 мм у o4 Pro
 
 ## можно ли записывать OSD на DVR в очках?
-!!! failure "нельзя - на старом поколении очков:"
+!!! failure "нельзя: первое поколение очков"
 
     * FPV Goggles (V1)
     * FPV Goggles V2
 
-!!! success "можно - на новом поколении очков:"
+!!! success "можно: второе и третье поколение очков"
 
     * Goggles 2
     * Goggles Integra
@@ -97,7 +99,7 @@ glightbox: true
     * Goggles N3
 
     !!! warning ""
-        в Goggles 2 + Goggles Integra настройка отсутствует при работе с DJI FPV Air Unit и Caddx Vista</br></br>если вы хотите включить или отключить запись OSD на DVR очков -  переключитесь в режим о3, проведите манипуляции с настройками и это так же применится на работу с первым поколением юнитов
+        в Goggles 2 и Goggles Integra этой настройки нет в меню, если они работают с DJI FPV Air Unit или Caddx Vista</br></br>чтобы включить или отключить запись, переключите очки в режим o3 и измените настройку там: она сохранится и для юнитов первого поколения
 
     === "RU"
         настройки → камера → расширенные настройки камеры → запись обзора камеры :material-toggle-switch-outline:
@@ -107,20 +109,21 @@ glightbox: true
 
 ## какие настройки нужны для стабилизации видео в Gyroflow?
 !!! tip ""
-    * отключить внутреннюю стабилизацию RockSteady (EIS)
-    * установить угол камеры широкий/wide
+    * отключите внутреннюю стабилизацию RockSteady (EIS)
+    * выберите широкий угол камеры (wide)
     !!! warning "не ищите отдельный файл с данными гироскопа"
-        в случае корректных настроек он будет встроен в видео
+        при таких настройках данные гироскопа уже встроены в видео
 
 ## что за .LRF файлы и можно ли их отключить?
 !!! failure "нельзя"
-    * файлы .LRF автоматически создаются при записи видео и используются для предварительного просмотра
-    * опции включения/отключения нет
-    * так же в настоящий момент нет четкого понимания в каком случае они пишутся, а в каком нет
+    * это копии видео в низком разрешении для предпросмотра
+    * камера создаёт их сама, но не всегда: от чего это зависит, мы пока не знаем
+    * настройки, которая их отключает, нет
 
 ## как подключить юнит к полетному контроллеру?
 !!! tip ""
-    * согласно схеме подключения (wiring diagram) для вашего полетного контроллера
+    * по схеме подключения (wiring diagram) вашего полётного контроллера
+    * распиновка юнитов:
     === "FPV Air Unit"
         <figure markdown="span">
         ![Image title](./images/og_au_wiring_light.png){ width="100%" .on-glb }
@@ -149,20 +152,20 @@ glightbox: true
 
 ## как активировать юнит?
 !!! tip ""
-    - установить нужный DJI Assistant 2
-        - см. [какой ассистент нужен](dji_assistant.md)
-    - возможность активировать появится согласно особенностям конкретного юнита:
+    - установите нужный DJI Assistant 2
+        - см. [какой ассистент нужен](#какой-ассистент-нужен)
+    - подключите питание; какое нужно, зависит от юнита:
         - DJI FPV Air Unit
-            - :material-battery-plus-outline:{ .red_cross } для активации необходимо внешнее питание
+            - :material-battery-plus-outline:{ .red_cross } нужно внешнее питание
         - Caddx Vista
-            - :material-battery-plus-outline:{ .red_cross } для активации необходимо внешнее питание
+            - :material-battery-plus-outline:{ .red_cross } нужно внешнее питание
         - DJI o3 Air Unit
-            - :material-usb-c-port:{ .green_check } для активации достаточно питания от USB
+            - :material-usb-c-port:{ .green_check } хватит питания от USB
         - DJI o4 Air Unit
-            - :material-battery-plus-outline:{ .red_cross } для активации необходимо внешнее питание
+            - :material-battery-plus-outline:{ .red_cross } нужно внешнее питание
         - DJI o4 Pro Air Unit
-            - :material-battery-plus-outline:{ .red_cross } для активации необходимо внешнее питание
+            - :material-battery-plus-outline:{ .red_cross } нужно внешнее питание
 
-## почему падает связь ELRS 2.4 при работе с Goggles 3  или Goggles N3?
+## почему падает связь ELRS 2.4 при работе с Goggles 3 или Goggles N3?
 !!! tip ""
-    см. [Goggles 3 и Goggles N3 мешают ELRS 2.4](known_bugs.md##goggles-3-и-goggles-n3-мешают-elrs-24)
+    см. [Goggles 3 и Goggles N3 мешают ELRS 2.4](known_bugs.md#goggles-3-и-goggles-n3-мешают-elrs-24)

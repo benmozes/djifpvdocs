@@ -1,2 +1,6 @@
 docs/stylesheets/.DS_Store
 venv/
+
+.venv/
+.cache/
+site/

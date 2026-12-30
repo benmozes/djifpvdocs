@@ -91,6 +91,15 @@
         display: none !important;
       }
   
+      /* Фон главной светлый, поэтому и в тёмной теме берём цвета светлой */
+      [data-md-color-scheme="slate"] :is(.md-header__button, .md-header__title, .md-header__source, .md-search__button, .md-tabs, .mdx-hero) {
+          --md-default-fg-color: #000000de;
+          --md-default-fg-color--light: #0000008c;
+          --md-default-fg-color--lighter: #00000052;
+          --md-default-fg-color--lightest: #0000000d;
+          --md-default-bg-color--light: #ffffffb3;
+          color: var(--md-default-fg-color);
+      }
         </style>
   {% endblock %}
   {% block content %}
@@ -103,12 +112,12 @@
                   <div class="mdx-hero__content">
                     <h1>Для тех, кому недостаточно готовых решений от DJI</h1>
                     <p>{{ config.site_description }}</p>
-                    <p style="opacity: 80%; font-size: 80%; padding-right: 5%;">Информации об DJI FPV Drone, Avata, Avata 2, Neo, Flip и прочих готовых дронах от DJI нет и не планируется.</p>
+                    <p style="opacity: 80%; font-size: 80%; padding-right: 5%;">Носители здесь не обсуждаем: ни самодельные, ни готовые дроны DJI (FPV Drone, Avata, Avata 2, Neo, Flip).</p>
                     <a href="{{ page.next_page.url | url }}" title="{{ page.next_page.title | e }}" class="md-button md-button--primary">
                       База знаний
                     </a>
                     <a href="{{ 'https://t.me/djifpvru' | url }}" title="DJI FPV в Telegram" class="md-button">
-                      Чат в telegram
+                      Чат в Telegram
                     </a>
                   </div>
                 </div>

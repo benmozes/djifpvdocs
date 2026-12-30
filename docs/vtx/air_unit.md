@@ -20,12 +20,12 @@ glightbox: true
 
 ### актуальная прошивка
 !!! danger ""
-    :material-battery-plus-outline:{ .red_cross } для прошивки и активации необходимо внешнее питание 
+    :material-battery-plus-outline:{ .red_cross } для прошивки и активации нужно внешнее питание 
 
 * _для работы с очками FPV Goggles V1 и V2_
-    * v01.00.0608
+    * v01.00.06.08
 * _для работы с очками Goggles 2 и Integra_
-    * v01.01.0000
+    * v01.01.00.00
     * рекомендуемый софт для прошивки - <a href="https://www.dji.com/downloads/softwares/dji-assistant-2-dji-fpv-series" target="_blank">DJI Assistant 2 (DJI FPV Series):octicons-link-external-16:</a>
         * [зеркало](https://www.djifpv.ru/knowledge_base/dji_assistant/#dji-assistant-2-dji-fpv-series) :material-file-download-outline:
 
@@ -69,7 +69,7 @@ glightbox: true
     * :material-link:{ .green_check } DJI Goggles Integra[^6]
     * :material-link-off:{ .red_cross } DJI Goggles 3
     * :material-link-off:{ .red_cross } DJI Goggles N3
-* апппаратура управления:
+* аппаратура управления:
     * :material-link:{ .green_check } FPV Remote Controller[^7] 
     * :material-link:{ .green_check } FPV Remote Controller 2[^8]
     * :material-link-off:{ .red_cross } FPV Remote Controller 3
@@ -78,7 +78,7 @@ glightbox: true
 
 ### схема подключения
 
-распиновкa DJI FPV Air Unit
+распиновка DJI FPV Air Unit
 
 <figure markdown="span">
 ![Image title](./images/og_au_wiring_light.png){ width="100%" .on-glb }

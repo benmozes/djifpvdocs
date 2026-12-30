@@ -17,7 +17,7 @@ description: Актуальная прошивка, спеки, совмести
 - 2023-03-28
 
 ### актуальная прошивка
-- v01.08.0000
+- v01.11.0000
 - рекомендуемый софт для прошивки - <a href="https://www.dji.com/downloads/softwares/dji-assistant-2-consumer-drones-series" target="_blank">DJI Assistant 2 (Consumer Drones Series):octicons-link-external-16:</a>
     - [зеркало](https://www.djifpv.ru/knowledge_base/dji_assistant/#dji-assistant-2-consumer-drone-series) :material-file-download-outline:
 
@@ -28,7 +28,7 @@ description: Актуальная прошивка, спеки, совмести
     * :material-link:{ .green_check } o3 Air Unit
     * :material-link:{ .green_check } o4 Air Unit
     * :material-link:{ .green_check } o4 Air Unit pro
-* апппаратура управления:
+* аппаратура управления:
     * :material-link-off:{ .red_cross } FPV Remote Controller 
     * :material-link:{ .green_check } FPV Remote Controller 2
     * :material-link-off:{ .red_cross } FPV Remote Controller 3
@@ -38,7 +38,7 @@ description: Актуальная прошивка, спеки, совмести
 ### ключевые параметры
 ??? abstract "список параметров"
     1. **Вес**
-        - ~410 гр (включая батарею)
+        - ~410 г (включая батарею)
     2. **Размер дисплея**
         - 0.49 дюйма x2
     3. **Разрешение дисплеев**
@@ -64,7 +64,7 @@ description: Актуальная прошивка, спеки, совмести
         - максимальная мощность зарядки 15Вт (в выключенном состоянии)
         - ёмкость 2450 mAh
     12. **Разъем антенн**
-        - аннтенны несъемные[^4]
+        - антенны несъемные[^4]
     13. **Формат карт памяти** 
         - microSD (до 512GB)
     14. **AV-in**
@@ -82,7 +82,7 @@ description: Актуальная прошивка, спеки, совмести
   <figcaption>TX/RX — приём и передача, RX — только приём. Расположение антенн показано схематично.</figcaption>
 </figure>
 
-### audeince mode/broadcast (трансляция)
+### audience mode/broadcast (трансляция)
 * :material-link-off:{ .red_cross }  DJI FPV Goggles
 * :material-link:  DJI FPV Goggles V2
     * :material-link-off:{ .red_cross } первое поколение юнитов
@@ -95,8 +95,8 @@ description: Актуальная прошивка, спеки, совмести
 
 [^1]: видеопередатчик должен быть на прошивке v01.01.00.00
 [^2]: видеопередатчик должен быть на прошивке v01.01.00.00
-[^3]: используется с аватой и другими готовыми DJI квадрокоптерами в странах где 5.8ГГц не входит в список разрешенных
-[^4]: можно заменить две внешние антенны, но это потребует разбора очков. NB это не хотелка DJI, а требования сертификации 
+[^3]: используется с Avata и другими готовыми дронами DJI в странах, где диапазон 5.8 ГГц не разрешён
+[^4]: можно заменить две внешние антенны, но это потребует разбора очков. NB: это не хотелка DJI, а требование сертификации 
 [^5]: в комплекте есть набор съемных линз с разными поправками диоптрий
 [^6]: используется только в США, где, согласно правилам Remote ID, нужно передавать и точку пилота; на работу DIY юнитов не влияет
 
